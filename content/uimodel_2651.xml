@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel adoev="2026" csempeMod="MENU" id="2651" info="BEVALLÁS a biztonságos és gazdaságos gyógyszer- és gyógyászatisegédeszköz-ellátás, valamint a gyógyszerforgalmazás általános szabályairól szóló 2006. évi XCVIII. törvény által bevallásra kötelezettek részére" mainDocumentId="2651" major="1" minor="0" mukodesiMod="NORMAL" name="2651" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Bevallás a biztonságos és gazdaságos gyógyszer- és gyógyászatisegédeszköz-ellátás, valamint a gyógyszerforgalmazás általános szabályairól szóló 2006. évi XCVIII. törvény által bevallásra kötelezettek részére" webName="2651" webOnell="false">
+<WebUIModel adoev="2026" csempeMod="MENU" id="2651" info="BEVALLÁS a biztonságos és gazdaságos gyógyszer- és gyógyászatisegédeszköz-ellátás, valamint a gyógyszerforgalmazás általános szabályairól szóló 2006. évi XCVIII. törvény által bevallásra kötelezettek részére" mainDocumentId="2651" major="2" minor="0" mukodesiMod="NORMAL" name="2651" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Bevallás a biztonságos és gazdaságos gyógyszer- és gyógyászatisegédeszköz-ellátás, valamint a gyógyszerforgalmazás általános szabályairól szóló 2006. évi XCVIII. törvény által bevallásra kötelezettek részére" webName="2651" webOnell="false">
     <Form id="2651" name="2651" webDefaultLength="4" webInfo="Bevallás a biztonságos és gazdaságos gyógyszer- és gyógyászatisegédeszköz-ellátás, valamint a gyógyszerforgalmazás általános szabályairól szóló 2006. évi XCVIII. törvény által bevallásra kötelezettek részére" webName="2651">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -3959,8 +3959,8 @@
             <Msg>A "Bevallást kitöltő adatai" mezőcsoport csak publikus ONYA felületen tölthető ki. (Hibakód=&lt;M317&gt;)</Msg>
         </Message>
         <Message id="5" msgLevel="fatalerror">
-            <CalcId>101000</CalcId>
-            <CalcId>101001</CalcId>
+            <CalcId>17555</CalcId>
+            <CalcId>17172</CalcId>
             <CalcId>17169</CalcId>
             <CalcId>17169</CalcId>
             <CalcId>17169</CalcId>
@@ -3977,39 +3977,39 @@
             <Msg>A  Két évre vonatkozó engedmény esetén - Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport csak akkor tölthető ki, ha jelölt "az adott hónapban két évre vonatkozó engedményt kíván igénybe venni" mező és az "adóév" mező kitöltött.. Ha jelölt "az adott hónapban két évre vonatkozó engedményt kíván igénybe venni" mező, akkor a  Két évre vonatkozó engedmény esetén - Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportnak adatot kell tartalmaznia. (Hibakód=&lt;M224&gt;)</Msg>
         </Message>
         <Message id="6" msgLevel="error">
-            <CalcId>101002</CalcId>
+            <CalcId>17249</CalcId>
             <Msg>A bevallás jellege mező értéke O (önellenőrzés), akkor az önellenőrzési mezőcsoport kitöltése kötelező. (Hibakód=&lt;o008&gt;)</Msg>
         </Message>
         <Message id="7" msgLevel="error">
-            <CalcId>101003</CalcId>
+            <CalcId>17345</CalcId>
             <Msg>Ha a bevallás gyakorisága: "H", akkor a Kötelezettség menüpontban a Kötelezettség egyéb adatai mezőcsoport (Gyftv. vonatkozó hivatkozásai) közül legalább egyet jelölni kell. (Hibakód=&lt;M027&gt;)</Msg>
         </Message>
         <Message id="8" msgLevel="error">
-            <CalcId>101004</CalcId>
+            <CalcId>16934</CalcId>
             <CalcId>17325</CalcId>
             <Msg>Ha a bevallás gyakorisága: "E", vagy "G" akkor a Kötelezettség menüpont Kötelezettség egyéb adatai mezőcsoport közül  csak a Gyftv. 36. § (1) bekezdése szerinti kötelezettségek választhatóak, de legalább egyet jelölnie kell. (Hibakód=&lt;M029&gt;)</Msg>
         </Message>
         <Message id="9" msgLevel="error">
-            <CalcId>101005</CalcId>
+            <CalcId>17250</CalcId>
             <Msg>A Kötelezettség menüpontnak kitöltöttnek kell lennie. (Hibakód=&lt;M101&gt;)</Msg>
         </Message>
         <Message id="10" msgLevel="error">
-            <CalcId>101006</CalcId>
+            <CalcId>17251</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Bevallás az egyes havi kötelezettségekről, vagy a Bevallás az éves előleg-kötelezettségről, vagy a Bevallás az éves fizetési kötelezettségről mezőcsoportok közül egyszerre csak egy tölthető ki. (Hibakód=&lt;M104&gt;)</Msg>
         </Message>
         <Message id="11" msgLevel="error">
-            <CalcId>101007</CalcId>
+            <CalcId>16990</CalcId>
             <CalcId>16989</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Bevallás az egyes havi adókötelezettségekről mezőcsoportban a Gyftv. 40/A. § (1) bekezdés szerinti bekezdés szerinti adónem (283) sorában a havi befizetési kötelezettség összege mező egyenlő az engedmény érvényesítése nélküli havi befizetési kötelezettség mező adatának és adatának különbségével, de ennek az összegnek kisebbnek kell lennie, mint a havi befizetési kötelezettség alapja mező adata. (Hibakód=&lt;M120&gt;)</Msg>
         </Message>
         <Message id="12" msgLevel="error">
-            <CalcId>101008</CalcId>
+            <CalcId>16973</CalcId>
             <Msg>[KÖTELEZETTSÉG] Ha a Gyftv. 36. § (1) bekezdés szerinti kötelezetség sorában a havi befizetési kötelezettség alapja nagyobb, mint nulla, és a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény, és az engedmény érvényesítése nélküli havi befizetési kötelezettség mező adata nem egyenlő, valamint a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény szerinti engedmény mező üres, és az engedmény érvényesítése nélküli havi befizetési kötelezettség mező nem nulla, akkor a havi befizetési kötelezettség adata is nagyobb, mint nulla. (Hibakód=&lt;M111&gt;)</Msg>
         </Message>
         <Message id="13" msgLevel="error">
-            <CalcId>101009</CalcId>
-            <CalcId>101010</CalcId>
-            <CalcId>101011</CalcId>
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
             <CalcId>17124</CalcId>
             <CalcId>17125</CalcId>
             <CalcId>17126</CalcId>
@@ -4024,70 +4024,70 @@
             <Msg>[KÖTELEZETTSÉG] A Bevallás az egyes havi kötelezettségekről mezőcsoport csak akkor tölthető ki, ha a bevallás gyakorisága: H (havi). (Hibakód=&lt;M115&gt;)</Msg>
         </Message>
         <Message id="14" msgLevel="error">
-            <CalcId>101012</CalcId>
+            <CalcId>16997</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Bevallás az egyes havi adókötelezettségekről mezőcsoportban a Gyftv. 40/A. § (1) bekezdés szerinti adónem (283) sorában a havi befizetési kötelezettség alapja nagyobb, mint nulla, és a  Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény és az engedmény érvényesítése nélküli havi befizetési kötelezettség adata nem egyenlő, valamint a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény mező üres, és az engedmény érvényesítése nélküli havi befizetési kötelezettség mező adata nem nulla, akkor a havi befizetési kötelezettség összege is nagyobb, mint nulla. Ha az engedmény érvényesítése nélküli havi befizetési kötelezettség adata nulla, vagy egyenlő a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény adatával, akkor a havi befizetési kötelezettség összege lehet nulla, függetlenül attól, hogy a havi befizetési kötelezettség alapja összeg nagyobb, mint nulla. (Hibakód=&lt;M126&gt;)</Msg>
         </Message>
         <Message id="15" msgLevel="error">
-            <CalcId>101013</CalcId>
-            <CalcId>101014</CalcId>
-            <CalcId>101015</CalcId>
-            <CalcId>101016</CalcId>
-            <CalcId>101017</CalcId>
-            <CalcId>101018</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100009</CalcId>
             <Msg>Minden sor Jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata adata kisebb, vagy egyenlő, mint Az engedmény megállapításához figyelembe vett K+F ráfordítás összeg adata.  (Hibakód=&lt;M207&gt;)</Msg>
         </Message>
         <Message id="16" msgLevel="error">
-            <CalcId>101019</CalcId>
+            <CalcId>17044</CalcId>
             <Msg>[ÖNELLENŐRZÉS] Ha a bevallás jellege: "O",akkor az Adónemenkénti kötelezettség-változás és önellenőrzési pótlék mezőcsoport sorai (243, 244, 246, 247, 248, 283 adónemek) közül legalább egynél a Kötelezettség változása (+,-) mezőben nullától eltérő számnak kell lennie. Kivéve, ha jelölve van az Ismételt önellenőrzés mező.  (Hibakód=&lt;M251&gt;)</Msg>
         </Message>
         <Message id="17" msgLevel="error">
-            <CalcId>101020</CalcId>
+            <CalcId>17156</CalcId>
             <Msg>A Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban a 243-as adónem sorában a Jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata kisebb, vagy egyenlő mint a Bevallás az egyes havi kötelezettségekről mezőcsoport 243-as adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény összege. (Hibakód=&lt;M219&gt;)</Msg>
         </Message>
         <Message id="18" msgLevel="error">
-            <CalcId>101021</CalcId>
+            <CalcId>17157</CalcId>
             <Msg>A Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban a 246-os adónem sorában a Jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata kisebb, vagy egyenlő mint a Bevallás az egyes havi kötelezettségekről mezőcsoport 246-os adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény összege. (Hibakód=&lt;M220&gt;)</Msg>
         </Message>
         <Message id="19" msgLevel="error">
-            <CalcId>101022</CalcId>
+            <CalcId>17158</CalcId>
             <Msg>A Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban a 283-as adónem sorában a Jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata kisebb, vagy egyenlő mint a Bevallás az egyes havi kötelezettségekről mezőcsoport 283-as adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény összege. (Hibakód=&lt;M221&gt;)</Msg>
         </Message>
         <Message id="20" msgLevel="error">
-            <CalcId>101023</CalcId>
+            <CalcId>17324</CalcId>
             <Msg>Ha a bevallás jellemzői mezőcsoportban a bevallás jelleg: O, és az Önellenőrzés menüpontban jelölte, hogy bevallása ismételt önellenőrzésnek minősül, akkor az Önellenőrzés menüpontban az Adónemenkénti kötelezettség-változás és önellenőrzési pótlék mezőcsoportban kell lennie adatnak. (Hibakód=&lt;M273&gt;)</Msg>
         </Message>
         <Message id="21" msgLevel="error">
-            <CalcId>101024</CalcId>
+            <CalcId>17520</CalcId>
             <Msg>[Nyomtatvány] A bevallás jellege mező értéke O (önellenőrzés), H (helyesbítés), I (ismételt önellenőrzés), vagy üres lehet. (Hibakód=&lt;1052378/o001&gt;)</Msg>
         </Message>
         <Message id="22" msgLevel="error">
-            <CalcId>101025</CalcId>
+            <CalcId>17521</CalcId>
             <Msg>[Nyomtatvány] Amennyiben a bevallás jellege mező értéke O (önellenőrzés) vagy I (ismételt önellenőrzés), akkor az önellenőrzési melléklet kitöltése kötelező. (Hibakód=&lt;1052593/o007&gt;)</Msg>
         </Message>
         <Message id="23" msgLevel="error">
-            <CalcId>101026</CalcId>
+            <CalcId>17522</CalcId>
             <Msg>[Nyomtatvány] A bevallás jellege mező értéke O (önellenőrzés), H (helyesbítés) vagy üres lehet.  (Hibakód=&lt;1052636/o009&gt;)</Msg>
         </Message>
         <Message id="24" msgLevel="error">
-            <CalcId>101027</CalcId>
+            <CalcId>17523</CalcId>
             <Msg>[Nyomtatvány] Kérem, adja meg a 17/R bizonylat vonalkódját/vonalkódjait, amennyiben történt részutalás, ellenkező esetben ne töltse ki a Részutalás mezőt! A 17/R vonalkód mezőket oszlop folytonosan kell kitölteni. Egy vonalkód csak egyszer szerepelhet. (Hibakód=&lt;1052344/z019&gt;)</Msg>
         </Message>
         <Message id="25" msgLevel="error">
-            <CalcId>101028</CalcId>
+            <CalcId>17524</CalcId>
             <Msg>[Nyomtatvány] A 17/R vonalkódja(i) mezőt csak részutalás esetén lehet kitölteni, ennek megtörténtét jelölje a Részutalás mezőben! Ha nem történt részutalás, akkor a mezőket hagyja üresen!  (Hibakód=&lt;1052428/z020&gt;)</Msg>
         </Message>
         <Message id="26" msgLevel="error">
-            <CalcId>101029</CalcId>
+            <CalcId>17525</CalcId>
             <Msg>[Nyomtatvány] [REVIZORI] Az RDAT lapon a Felszámolás jellege mező csak F3 kódú bevallás esetében tölthető ki!  (Hibakód=&lt;1052640/z021&gt;)</Msg>
         </Message>
         <Message id="27" msgLevel="error">
-            <CalcId>101030</CalcId>
+            <CalcId>17526</CalcId>
             <Msg>[Nyomtatvány] [REVIZORI] Az RDAT lapon a Felszámolás jellege mezőt F3 kódú bevallás esetében kötelező kitölteni!  (Hibakód=&lt;1052429/z022&gt;)</Msg>
         </Message>
         <Message id="28" msgLevel="error">
-            <CalcId>101031</CalcId>
-            <CalcId>100002</CalcId>
-            <CalcId>100003</CalcId>
+            <CalcId>100010</CalcId>
+            <CalcId>100011</CalcId>
+            <CalcId>100012</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
         <Message id="29" msgLevel="error">
@@ -5121,64 +5121,64 @@
             <Msg>A Részletezés a 162/2009. (VIII. 3.) Korm. rendelet 3. §-ában meghatározott adatszolgáltatási kötelezettséghez mezőcsoport minden sorában: az engedmény összege K+F ráfordítás figyelembe vett megállapításához mező adata egyenlő ugyanazon sor az engedmény megállapításához figyelembe vett K+F ráfordítás összegéből saját ráfordítás + az engedmény megállapításához figyelembe vett K+F ráfordítás összegéből konszolidációba bevont érintett vállalkozás ráfordítása mező adatával. Minden sorra igaz. (Hibakód=&lt;M200&gt;)</Msg>
         </Message>
         <Message id="169" msgLevel="warning">
-            <CalcId>100040</CalcId>
-            <CalcId>100017</CalcId>
-            <CalcId>100018</CalcId>
-            <CalcId>100021</CalcId>
-            <CalcId>100023</CalcId>
-            <CalcId>100041</CalcId>
-            <CalcId>100032</CalcId>
-            <CalcId>100039</CalcId>
-            <CalcId>100082</CalcId>
-            <CalcId>100083</CalcId>
-            <CalcId>100084</CalcId>
-            <CalcId>100006</CalcId>
-            <CalcId>100056</CalcId>
-            <CalcId>100007</CalcId>
-            <CalcId>100058</CalcId>
-            <CalcId>100048</CalcId>
             <CalcId>100049</CalcId>
-            <CalcId>100067</CalcId>
-            <CalcId>100069</CalcId>
+            <CalcId>100026</CalcId>
+            <CalcId>100027</CalcId>
+            <CalcId>100030</CalcId>
+            <CalcId>100032</CalcId>
             <CalcId>100050</CalcId>
-            <CalcId>100051</CalcId>
-            <CalcId>100068</CalcId>
-            <CalcId>100070</CalcId>
-            <CalcId>100085</CalcId>
-            <CalcId>100086</CalcId>
-            <CalcId>100087</CalcId>
-            <CalcId>100088</CalcId>
-            <CalcId>100052</CalcId>
-            <CalcId>100053</CalcId>
-            <CalcId>100054</CalcId>
-            <CalcId>100055</CalcId>
+            <CalcId>100041</CalcId>
+            <CalcId>100048</CalcId>
+            <CalcId>100091</CalcId>
+            <CalcId>100092</CalcId>
+            <CalcId>100093</CalcId>
+            <CalcId>100015</CalcId>
+            <CalcId>100065</CalcId>
+            <CalcId>100016</CalcId>
+            <CalcId>100067</CalcId>
             <CalcId>100057</CalcId>
+            <CalcId>100058</CalcId>
+            <CalcId>100076</CalcId>
+            <CalcId>100078</CalcId>
             <CalcId>100059</CalcId>
             <CalcId>100060</CalcId>
+            <CalcId>100077</CalcId>
+            <CalcId>100079</CalcId>
+            <CalcId>100094</CalcId>
+            <CalcId>100095</CalcId>
+            <CalcId>100096</CalcId>
+            <CalcId>100097</CalcId>
             <CalcId>100061</CalcId>
             <CalcId>100062</CalcId>
             <CalcId>100063</CalcId>
             <CalcId>100064</CalcId>
-            <CalcId>100065</CalcId>
+            <CalcId>100066</CalcId>
+            <CalcId>100068</CalcId>
+            <CalcId>100069</CalcId>
+            <CalcId>100070</CalcId>
+            <CalcId>100071</CalcId>
+            <CalcId>100072</CalcId>
             <CalcId>100073</CalcId>
             <CalcId>100074</CalcId>
-            <CalcId>100075</CalcId>
-            <CalcId>100076</CalcId>
-            <CalcId>100077</CalcId>
-            <CalcId>100078</CalcId>
-            <CalcId>100011</CalcId>
-            <CalcId>100010</CalcId>
-            <CalcId>100009</CalcId>
-            <CalcId>100033</CalcId>
-            <CalcId>100034</CalcId>
-            <CalcId>100035</CalcId>
-            <CalcId>100036</CalcId>
-            <CalcId>100037</CalcId>
-            <CalcId>100038</CalcId>
-            <CalcId>100012</CalcId>
-            <CalcId>100013</CalcId>
-            <CalcId>100014</CalcId>
-            <CalcId>100008</CalcId>
+            <CalcId>100082</CalcId>
+            <CalcId>100083</CalcId>
+            <CalcId>100084</CalcId>
+            <CalcId>100085</CalcId>
+            <CalcId>100086</CalcId>
+            <CalcId>100087</CalcId>
+            <CalcId>100020</CalcId>
+            <CalcId>100019</CalcId>
+            <CalcId>100018</CalcId>
+            <CalcId>100042</CalcId>
+            <CalcId>100043</CalcId>
+            <CalcId>100044</CalcId>
+            <CalcId>100045</CalcId>
+            <CalcId>100046</CalcId>
+            <CalcId>100047</CalcId>
+            <CalcId>100021</CalcId>
+            <CalcId>100022</CalcId>
+            <CalcId>100023</CalcId>
+            <CalcId>100017</CalcId>
             <Msg>Ellenőrizze, hogy valóban ezer forintban adta meg az adatot! (Hibakód=&lt;m005&gt;)</Msg>
         </Message>
         <SearchFieldGroupId>120002</SearchFieldGroupId>
@@ -5255,7 +5255,7 @@
             <Value>2024</Value>
             <Value>2025</Value>
         </ValuesList>
-        <ValuesList id="-1964552940" index="7">
+        <ValuesList id="-1095565034" index="7">
             <List>2012</List>
             <List>2013</List>
             <List>2014</List>
@@ -5269,6 +5269,7 @@
             <List>2022</List>
             <List>2023</List>
             <List>2024</List>
+            <List>2025</List>
             <Value>2012</Value>
             <Value>2013</Value>
             <Value>2014</Value>
@@ -5282,6 +5283,7 @@
             <Value>2022</Value>
             <Value>2023</Value>
             <Value>2024</Value>
+            <Value>2025</Value>
         </ValuesList>
     </Form>
 </WebUIModel>
