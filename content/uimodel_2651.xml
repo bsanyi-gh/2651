@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel adoev="2026" csempeMod="MENU" id="2651" info="BEVALLÁS a biztonságos és gazdaságos gyógyszer- és gyógyászatisegédeszköz-ellátás, valamint a gyógyszerforgalmazás általános szabályairól szóló 2006. évi XCVIII. törvény által bevallásra kötelezettek részére" mainDocumentId="2651" major="2" minor="0" mukodesiMod="NORMAL" name="2651" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Bevallás a biztonságos és gazdaságos gyógyszer- és gyógyászatisegédeszköz-ellátás, valamint a gyógyszerforgalmazás általános szabályairól szóló 2006. évi XCVIII. törvény által bevallásra kötelezettek részére" webName="2651" webOnell="false">
+<WebUIModel adoev="2026" csempeMod="MENU" id="2651" info="BEVALLÁS a biztonságos és gazdaságos gyógyszer- és gyógyászatisegédeszköz-ellátás, valamint a gyógyszerforgalmazás általános szabályairól szóló 2006. évi XCVIII. törvény által bevallásra kötelezettek részére" mainDocumentId="2651" major="3" minor="0" mukodesiMod="NORMAL" name="2651" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Bevallás a biztonságos és gazdaságos gyógyszer- és gyógyászatisegédeszköz-ellátás, valamint a gyógyszerforgalmazás általános szabályairól szóló 2006. évi XCVIII. törvény által bevallásra kötelezettek részére" webName="2651" webOnell="false">
     <Form id="2651" name="2651" webDefaultLength="4" webInfo="Bevallás a biztonságos és gazdaságos gyógyszer- és gyógyászatisegédeszköz-ellátás, valamint a gyógyszerforgalmazás általános szabályairól szóló 2006. évi XCVIII. törvény által bevallásra kötelezettek részére" webName="2651">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -3941,16 +3941,19 @@
         </Menu>
         <Message id="1" msgLevel="warning">
             <CalcId>17550</CalcId>
+            <CalcId>17569</CalcId>
             <CalcId>17252</CalcId>
             <Msg>Az Önellenőrzés menüpont akkor nyitható meg, ha a Bevallás jellege:"O", és a Bevallás a Gyftv. alapján havi, vagy évközi és éves bevallás benyújtására kötelezettek részére mezőcsoport valamelyike kitöltött. (Hibakód=&lt;M250&gt;)</Msg>
         </Message>
         <Message id="2" msgLevel="warning">
-            <CalcId>17541</CalcId>
+            <CalcId>17566</CalcId>
+            <CalcId>17567</CalcId>
             <CalcId>16951</CalcId>
             <Msg>A  Kötelezettség menüpont akkor nyílhat meg, ha a bevallás gyakorisága kitöltött. (Hibakód=&lt;M100&gt;)</Msg>
         </Message>
         <Message id="3" msgLevel="warning">
             <CalcId>17543</CalcId>
+            <CalcId>17568</CalcId>
             <CalcId>17353</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Részletezés a 162/2009.(VIII.3.) korm. rendelet 3. §-ában meghatározott adatszolgáltatási kötelezettséghez mezőcsoport csak akkor nyílik meg kitöltésre, ha a Bevallás az egyes havi kötelezettségekről mezőcsoport 243-as,  246-os, vagy 283-as adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény mező kitöltött, és az adat nagyobb, mint nulla. (Hibakód=&lt;M201&gt;)</Msg>
         </Message>
@@ -3976,37 +3979,41 @@
             <CalcId>17554</CalcId>
             <Msg>A  Két évre vonatkozó engedmény esetén - Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport csak akkor tölthető ki, ha jelölt "az adott hónapban két évre vonatkozó engedményt kíván igénybe venni" mező és az "adóév" mező kitöltött.. Ha jelölt "az adott hónapban két évre vonatkozó engedményt kíván igénybe venni" mező, akkor a  Két évre vonatkozó engedmény esetén - Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportnak adatot kell tartalmaznia. (Hibakód=&lt;M224&gt;)</Msg>
         </Message>
-        <Message id="6" msgLevel="error">
+        <Message id="6" msgLevel="fatalerror">
+            <CalcId>17570</CalcId>
+            <Msg>2026. január 1-jétől az EUNY mezőcsoport nem tölthető ki, az adókötelezettség csökkentése iránt kérelmet kell benyújtani, ha a kérelmét kizárólag arra hivatkozással terjeszti elő, hogy az adókötelezettséget megállapító jogszabály alaptörvény-ellenes vagy az Európai Unió kötelező jogi aktusába ütközik. (Hibakód=&lt;j002&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="error">
             <CalcId>17249</CalcId>
             <Msg>A bevallás jellege mező értéke O (önellenőrzés), akkor az önellenőrzési mezőcsoport kitöltése kötelező. (Hibakód=&lt;o008&gt;)</Msg>
         </Message>
-        <Message id="7" msgLevel="error">
+        <Message id="8" msgLevel="error">
             <CalcId>17345</CalcId>
             <Msg>Ha a bevallás gyakorisága: "H", akkor a Kötelezettség menüpontban a Kötelezettség egyéb adatai mezőcsoport (Gyftv. vonatkozó hivatkozásai) közül legalább egyet jelölni kell. (Hibakód=&lt;M027&gt;)</Msg>
         </Message>
-        <Message id="8" msgLevel="error">
+        <Message id="9" msgLevel="error">
             <CalcId>16934</CalcId>
             <CalcId>17325</CalcId>
             <Msg>Ha a bevallás gyakorisága: "E", vagy "G" akkor a Kötelezettség menüpont Kötelezettség egyéb adatai mezőcsoport közül  csak a Gyftv. 36. § (1) bekezdése szerinti kötelezettségek választhatóak, de legalább egyet jelölnie kell. (Hibakód=&lt;M029&gt;)</Msg>
         </Message>
-        <Message id="9" msgLevel="error">
+        <Message id="10" msgLevel="error">
             <CalcId>17250</CalcId>
             <Msg>A Kötelezettség menüpontnak kitöltöttnek kell lennie. (Hibakód=&lt;M101&gt;)</Msg>
         </Message>
-        <Message id="10" msgLevel="error">
+        <Message id="11" msgLevel="error">
             <CalcId>17251</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Bevallás az egyes havi kötelezettségekről, vagy a Bevallás az éves előleg-kötelezettségről, vagy a Bevallás az éves fizetési kötelezettségről mezőcsoportok közül egyszerre csak egy tölthető ki. (Hibakód=&lt;M104&gt;)</Msg>
         </Message>
-        <Message id="11" msgLevel="error">
+        <Message id="12" msgLevel="error">
             <CalcId>16990</CalcId>
             <CalcId>16989</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Bevallás az egyes havi adókötelezettségekről mezőcsoportban a Gyftv. 40/A. § (1) bekezdés szerinti bekezdés szerinti adónem (283) sorában a havi befizetési kötelezettség összege mező egyenlő az engedmény érvényesítése nélküli havi befizetési kötelezettség mező adatának és adatának különbségével, de ennek az összegnek kisebbnek kell lennie, mint a havi befizetési kötelezettség alapja mező adata. (Hibakód=&lt;M120&gt;)</Msg>
         </Message>
-        <Message id="12" msgLevel="error">
+        <Message id="13" msgLevel="error">
             <CalcId>16973</CalcId>
             <Msg>[KÖTELEZETTSÉG] Ha a Gyftv. 36. § (1) bekezdés szerinti kötelezetség sorában a havi befizetési kötelezettség alapja nagyobb, mint nulla, és a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény, és az engedmény érvényesítése nélküli havi befizetési kötelezettség mező adata nem egyenlő, valamint a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény szerinti engedmény mező üres, és az engedmény érvényesítése nélküli havi befizetési kötelezettség mező nem nulla, akkor a havi befizetési kötelezettség adata is nagyobb, mint nulla. (Hibakód=&lt;M111&gt;)</Msg>
         </Message>
-        <Message id="13" msgLevel="error">
+        <Message id="14" msgLevel="error">
             <CalcId>100001</CalcId>
             <CalcId>100002</CalcId>
             <CalcId>100003</CalcId>
@@ -4023,11 +4030,11 @@
             <CalcId>17126</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Bevallás az egyes havi kötelezettségekről mezőcsoport csak akkor tölthető ki, ha a bevallás gyakorisága: H (havi). (Hibakód=&lt;M115&gt;)</Msg>
         </Message>
-        <Message id="14" msgLevel="error">
+        <Message id="15" msgLevel="error">
             <CalcId>16997</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Bevallás az egyes havi adókötelezettségekről mezőcsoportban a Gyftv. 40/A. § (1) bekezdés szerinti adónem (283) sorában a havi befizetési kötelezettség alapja nagyobb, mint nulla, és a  Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény és az engedmény érvényesítése nélküli havi befizetési kötelezettség adata nem egyenlő, valamint a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény mező üres, és az engedmény érvényesítése nélküli havi befizetési kötelezettség mező adata nem nulla, akkor a havi befizetési kötelezettség összege is nagyobb, mint nulla. Ha az engedmény érvényesítése nélküli havi befizetési kötelezettség adata nulla, vagy egyenlő a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény adatával, akkor a havi befizetési kötelezettség összege lehet nulla, függetlenül attól, hogy a havi befizetési kötelezettség alapja összeg nagyobb, mint nulla. (Hibakód=&lt;M126&gt;)</Msg>
         </Message>
-        <Message id="15" msgLevel="error">
+        <Message id="16" msgLevel="error">
             <CalcId>100004</CalcId>
             <CalcId>100005</CalcId>
             <CalcId>100006</CalcId>
@@ -4036,61 +4043,61 @@
             <CalcId>100009</CalcId>
             <Msg>Minden sor Jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata adata kisebb, vagy egyenlő, mint Az engedmény megállapításához figyelembe vett K+F ráfordítás összeg adata.  (Hibakód=&lt;M207&gt;)</Msg>
         </Message>
-        <Message id="16" msgLevel="error">
+        <Message id="17" msgLevel="error">
             <CalcId>17044</CalcId>
             <Msg>[ÖNELLENŐRZÉS] Ha a bevallás jellege: "O",akkor az Adónemenkénti kötelezettség-változás és önellenőrzési pótlék mezőcsoport sorai (243, 244, 246, 247, 248, 283 adónemek) közül legalább egynél a Kötelezettség változása (+,-) mezőben nullától eltérő számnak kell lennie. Kivéve, ha jelölve van az Ismételt önellenőrzés mező.  (Hibakód=&lt;M251&gt;)</Msg>
         </Message>
-        <Message id="17" msgLevel="error">
+        <Message id="18" msgLevel="error">
             <CalcId>17156</CalcId>
             <Msg>A Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban a 243-as adónem sorában a Jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata kisebb, vagy egyenlő mint a Bevallás az egyes havi kötelezettségekről mezőcsoport 243-as adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény összege. (Hibakód=&lt;M219&gt;)</Msg>
         </Message>
-        <Message id="18" msgLevel="error">
+        <Message id="19" msgLevel="error">
             <CalcId>17157</CalcId>
             <Msg>A Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban a 246-os adónem sorában a Jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata kisebb, vagy egyenlő mint a Bevallás az egyes havi kötelezettségekről mezőcsoport 246-os adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény összege. (Hibakód=&lt;M220&gt;)</Msg>
         </Message>
-        <Message id="19" msgLevel="error">
+        <Message id="20" msgLevel="error">
             <CalcId>17158</CalcId>
             <Msg>A Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban a 283-as adónem sorában a Jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata kisebb, vagy egyenlő mint a Bevallás az egyes havi kötelezettségekről mezőcsoport 283-as adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény összege. (Hibakód=&lt;M221&gt;)</Msg>
         </Message>
-        <Message id="20" msgLevel="error">
+        <Message id="21" msgLevel="error">
             <CalcId>17324</CalcId>
             <Msg>Ha a bevallás jellemzői mezőcsoportban a bevallás jelleg: O, és az Önellenőrzés menüpontban jelölte, hogy bevallása ismételt önellenőrzésnek minősül, akkor az Önellenőrzés menüpontban az Adónemenkénti kötelezettség-változás és önellenőrzési pótlék mezőcsoportban kell lennie adatnak. (Hibakód=&lt;M273&gt;)</Msg>
         </Message>
-        <Message id="21" msgLevel="error">
+        <Message id="22" msgLevel="error">
             <CalcId>17520</CalcId>
             <Msg>[Nyomtatvány] A bevallás jellege mező értéke O (önellenőrzés), H (helyesbítés), I (ismételt önellenőrzés), vagy üres lehet. (Hibakód=&lt;1052378/o001&gt;)</Msg>
         </Message>
-        <Message id="22" msgLevel="error">
+        <Message id="23" msgLevel="error">
             <CalcId>17521</CalcId>
             <Msg>[Nyomtatvány] Amennyiben a bevallás jellege mező értéke O (önellenőrzés) vagy I (ismételt önellenőrzés), akkor az önellenőrzési melléklet kitöltése kötelező. (Hibakód=&lt;1052593/o007&gt;)</Msg>
         </Message>
-        <Message id="23" msgLevel="error">
+        <Message id="24" msgLevel="error">
             <CalcId>17522</CalcId>
             <Msg>[Nyomtatvány] A bevallás jellege mező értéke O (önellenőrzés), H (helyesbítés) vagy üres lehet.  (Hibakód=&lt;1052636/o009&gt;)</Msg>
         </Message>
-        <Message id="24" msgLevel="error">
+        <Message id="25" msgLevel="error">
             <CalcId>17523</CalcId>
             <Msg>[Nyomtatvány] Kérem, adja meg a 17/R bizonylat vonalkódját/vonalkódjait, amennyiben történt részutalás, ellenkező esetben ne töltse ki a Részutalás mezőt! A 17/R vonalkód mezőket oszlop folytonosan kell kitölteni. Egy vonalkód csak egyszer szerepelhet. (Hibakód=&lt;1052344/z019&gt;)</Msg>
         </Message>
-        <Message id="25" msgLevel="error">
+        <Message id="26" msgLevel="error">
             <CalcId>17524</CalcId>
             <Msg>[Nyomtatvány] A 17/R vonalkódja(i) mezőt csak részutalás esetén lehet kitölteni, ennek megtörténtét jelölje a Részutalás mezőben! Ha nem történt részutalás, akkor a mezőket hagyja üresen!  (Hibakód=&lt;1052428/z020&gt;)</Msg>
         </Message>
-        <Message id="26" msgLevel="error">
+        <Message id="27" msgLevel="error">
             <CalcId>17525</CalcId>
             <Msg>[Nyomtatvány] [REVIZORI] Az RDAT lapon a Felszámolás jellege mező csak F3 kódú bevallás esetében tölthető ki!  (Hibakód=&lt;1052640/z021&gt;)</Msg>
         </Message>
-        <Message id="27" msgLevel="error">
+        <Message id="28" msgLevel="error">
             <CalcId>17526</CalcId>
             <Msg>[Nyomtatvány] [REVIZORI] Az RDAT lapon a Felszámolás jellege mezőt F3 kódú bevallás esetében kötelező kitölteni!  (Hibakód=&lt;1052429/z022&gt;)</Msg>
         </Message>
-        <Message id="28" msgLevel="error">
+        <Message id="29" msgLevel="error">
             <CalcId>100010</CalcId>
             <CalcId>100011</CalcId>
             <CalcId>100012</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
-        <Message id="29" msgLevel="error">
+        <Message id="30" msgLevel="error">
             <CalcId>17546</CalcId>
             <CalcId>17382</CalcId>
             <CalcId>17370</CalcId>
@@ -4098,7 +4105,7 @@
             <CalcId>17372</CalcId>
             <Msg>009 ésM016 tiltás feltételei: Az Adózó neve mező tiltásának feltételei: ha az adószám első karaktere nem 1, 2 vagy 3 ha az adózó/természetes személy neve kitöltött.  (Hibakód=&lt;M067&gt;)</Msg>
         </Message>
-        <Message id="30" msgLevel="error">
+        <Message id="31" msgLevel="error">
             <CalcId>17547</CalcId>
             <CalcId>17548</CalcId>
             <CalcId>17549</CalcId>
@@ -4106,139 +4113,139 @@
             <CalcId>17373</CalcId>
             <Msg>Tiltás M016 hibakódhoz: Az Adózó/természetes személy neve mezők tiltásának feltételei: ha az adószám első karaktere 1, 2 vagy 3 ha az adózó neve kitöltött  (Hibakód=&lt;M066&gt;)</Msg>
         </Message>
-        <Message id="31" msgLevel="fatalerror">
+        <Message id="32" msgLevel="fatalerror">
             <CalcId>16889</CalcId>
             <Msg>Az "Adózó adószáma" kötelezően kitöltendő. (Hibakód=&lt;M001&gt;)</Msg>
         </Message>
-        <Message id="32" msgLevel="error">
+        <Message id="33" msgLevel="error">
             <CalcId>17359</CalcId>
             <CalcId>278</CalcId>
             <Msg>Ha az Ön által feltüntetett adószám első számjegye 1, 2, 3 értékű, akkor a nyomtatvány főlapján nem töltheti ki az adóazonosító jelet. (Hibakód=&lt;1052370/b006&gt;)</Msg>
         </Message>
-        <Message id="33" msgLevel="error">
+        <Message id="34" msgLevel="error">
             <CalcId>17367</CalcId>
             <CalcId>17374</CalcId>
             <CalcId>17375</CalcId>
             <Msg>Tlltás x043 és M054 hibakódokhoz: Az Bevallás típusa mező tiltásának feltételei: magánszemély esetén (az adószám nincs kitöltve, csak az adózóazonosító jel) ha a bevallás gyakorisága G.  (Hibakód=&lt;M069&gt;)</Msg>
         </Message>
-        <Message id="34" msgLevel="error">
+        <Message id="35" msgLevel="error">
             <CalcId>17365</CalcId>
             <CalcId>17366</CalcId>
             <CalcId>17364</CalcId>
             <Msg>Tlltás a x014, x025, x043 hibakódokhoz: Az Bevallás fajtája mező tiltásának feltételei: egyéni vállalkozó adózónál magánszemély esetén (az adószám nincs kitöltve, csak az adózóazonosító jel) ha a bevallás típusa M, A, E, B vagy üres.  (Hibakód=&lt;M068&gt;)</Msg>
         </Message>
-        <Message id="35" msgLevel="error">
+        <Message id="36" msgLevel="error">
             <CalcId>17346</CalcId>
             <CalcId>17377</CalcId>
             <CalcId>17376</CalcId>
             <Msg>Tiltás M042 és M063 hibakódokhoz: A Jelölje, ha a bevallásban az előtársasági időszakról is elszámol VAGY/ÉS a Kizárólag az előtársasági idő-szakra beadott bevallás kódja mezők tiltásának feltételei: az EBANK-ban nyilvántartott adózó (adószámának kezdete: 4,5,6,7,9) esetén a Kötelezettség egyéb adatai mezőcsoportban nem lehet egyszerre kitöltött a két előtársasági időszakra vonatkozó mező!  (Hibakód=&lt;M070&gt;)</Msg>
         </Message>
-        <Message id="36" msgLevel="error">
+        <Message id="37" msgLevel="error">
             <CalcId>1</CalcId>
             <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be. (Hibakód=&lt;1052628/a003&gt;)</Msg>
         </Message>
-        <Message id="37" msgLevel="error">
+        <Message id="38" msgLevel="error">
             <CalcId>2</CalcId>
             <Msg>Az Ön által feltüntetett adóazonosító jel hibás. (Hibakód=&lt;1052583/b002&gt;)</Msg>
         </Message>
-        <Message id="38" msgLevel="error">
+        <Message id="39" msgLevel="error">
             <CalcId>16892</CalcId>
             <CalcId>16893</CalcId>
             <CalcId>16894</CalcId>
             <Msg>Ha az "Adózó adószámának" első számjegye 4,5,6,7, vagy 9-es, akkor az "Adózó/természetes személy" nevének, valamint az "Adózó adóazonosító jelének" is kitöltöttnek kell lennie. (Hibakód=&lt;M006&gt;)</Msg>
         </Message>
-        <Message id="39" msgLevel="error">
+        <Message id="40" msgLevel="error">
             <CalcId>16895</CalcId>
             <CalcId>16896</CalcId>
             <CalcId>16897</CalcId>
             <Msg>Ha az "Adózó/természetes személy" neve kitöltött, akkor az "Adózó adóazonosító jelének" is kitöltöttnek kell lennie. Ez a feltétel fordítva is fennáll. (Hibakód=&lt;1082174/M007&gt;)</Msg>
         </Message>
-        <Message id="40" msgLevel="error">
+        <Message id="41" msgLevel="error">
             <CalcId>3</CalcId>
             <Msg>A "Hibásnak minősített bevallás vonalkódja" mezőben számjegy hiba van! (Hibakód=&lt;M004&gt;)</Msg>
         </Message>
-        <Message id="41" msgLevel="warning">
+        <Message id="42" msgLevel="warning">
             <CalcId>17</CalcId>
             <Msg>Figyelem! Csak akkor tölthető ki a hibásnak minősített bevallás vonalkódja, ha az adóhatóságtól az előzőleg elektronikus úton benyújtott, azonos időszakú 2651-es bevallása hibája miatt kiértesítő levelet kapott és a hibát kívánja javítani jelen bevallással.  A kiértesítő levél "Javítandó bevallás" rovatából a bizonylattípus után megadott 10 jegyű számsort (a javítandó bevallás iktatószámát) kell itt feltüntetni. (Hibakód=&lt;M005&gt;)</Msg>
         </Message>
-        <Message id="42" msgLevel="error">
+        <Message id="43" msgLevel="error">
             <CalcId>4</CalcId>
             <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be.  (Hibakód=&lt;1052380/q002&gt;)</Msg>
         </Message>
-        <Message id="43" msgLevel="error">
+        <Message id="44" msgLevel="error">
             <CalcId>16</CalcId>
             <Msg>[AZONOSÍTÓ ADATOK] Az "Adózó adószáma" és a "Jogelőd adószáma" nem egyezhet meg. (Hibakód=&lt;M002&gt;)</Msg>
         </Message>
-        <Message id="44" msgLevel="error">
+        <Message id="45" msgLevel="error">
             <CalcId>16891</CalcId>
             <Msg>[AZONOSÍTÓ ADATOK] Nem lehet kitöltött a "Jogelőd adószáma", ha az "Adózó adószáma" mező üres. (Hibakód=&lt;M003&gt;)</Msg>
         </Message>
-        <Message id="45" msgLevel="error">
+        <Message id="46" msgLevel="error">
             <CalcId>17102</CalcId>
             <CalcId>17103</CalcId>
             <CalcId>17104</CalcId>
             <CalcId>17105</CalcId>
             <Msg>Az "Adózó/természetes személy" és az "Adózó neve" mezők nem lehetnek együtt kitöltve. (Hibakód=&lt;M016&gt;)</Msg>
         </Message>
-        <Message id="46" msgLevel="error">
+        <Message id="47" msgLevel="error">
             <CalcId>18</CalcId>
             <Msg>Ha az "Adózó adószámának" első számjegye 1, 2 vagy 3, akkor az "Adózó nevének" kitöltöttnek kell lennie. (Hibakód=&lt;M009&gt;)</Msg>
         </Message>
-        <Message id="47" msgLevel="error">
+        <Message id="48" msgLevel="error">
             <CalcId>17101</CalcId>
             <CalcId>300</CalcId>
             <Msg>HA "Ügyintéző neve" kitöltött, ebben az esetben a telefonszámnak is kitöltöttnek kell lennie. Fordítva is igaz. (Hibakód=&lt;M014&gt;)</Msg>
         </Message>
-        <Message id="48" msgLevel="warning">
+        <Message id="49" msgLevel="warning">
             <CalcId>17253</CalcId>
             <CalcId>17254</CalcId>
             <Msg>Kérjük, hogy az esetleges későbbi egyeztetések érdekében az  ügyintéző neve és telefonszáma adatokat szíveskedjen kitölteni. (Hibakód=&lt;M064&gt;)</Msg>
         </Message>
-        <Message id="49" msgLevel="fatalerror">
+        <Message id="50" msgLevel="fatalerror">
             <CalcId>16929</CalcId>
             <CalcId>13</CalcId>
             <Msg>A bevallási időszak kezdő és záró dátumát kötelező kitölteni.  (Hibakód=&lt;M019&gt;)</Msg>
         </Message>
-        <Message id="50" msgLevel="warning">
+        <Message id="51" msgLevel="warning">
             <CalcId>16926</CalcId>
             <CalcId>16928</CalcId>
             <Msg>Ha a bevallás gyakorisága: "H", akkor a bevallási  időszak kezdő és záró dátumának azonos hónapban kell lennie. A bevallási időszak eleje eltérhet a hó elejétől, ha a tevékenységét hó közben kezdte, valamint az időszak vége akkor, ha a bevallás típusa, előtársasági időszak jelölésére szolgáló mezők közül bármelyik kitöltött.  (Hibakód=&lt;M018&gt;)</Msg>
         </Message>
-        <Message id="51" msgLevel="warning">
+        <Message id="52" msgLevel="warning">
             <CalcId>17076</CalcId>
             <CalcId>17077</CalcId>
             <CalcId>17078</CalcId>
             <Msg>Ha a bevallás gyakorisága: "E", akkor a bevallási időszak csak 2026.01.01.- 2026.12.31. lehet, és fordítva, kivéve ha a bevallás típusa kitöltött, valamint az előtársasági időszak jelölésére szolgáló két mező közül bármelyik kitöltött, valamint ha a tevékenységüket év közben kezdik. (Hibakód=&lt;M026&gt;)</Msg>
         </Message>
-        <Message id="52" msgLevel="warning">
+        <Message id="53" msgLevel="warning">
             <CalcId>17071</CalcId>
             <CalcId>17072</CalcId>
             <CalcId>17073</CalcId>
             <Msg>Ha a bevallás gyakorisága: "G", akkor a bevallási időszak csak 2026.01.01-2026.09.30 lehet. (Hibakód=&lt;M055&gt;)</Msg>
         </Message>
-        <Message id="53" msgLevel="error">
+        <Message id="54" msgLevel="error">
             <CalcId>288</CalcId>
             <Msg>A bevallási időszak végdátuma nem lehet korábbi, mint a bevallási időszak kezdő dátuma. (Hibakód=&lt;1052456/n018&gt;)</Msg>
         </Message>
-        <Message id="54" msgLevel="error">
+        <Message id="55" msgLevel="error">
             <CalcId>17350</CalcId>
             <Msg>Ha a bevallás gyakorisága: "E", akkor a bevallási időszak vége 2026.12.31, kivéve ha a bevallás típusa, vagy előtársasági időszakról is elszámol, vagy a "Kizárólag előtársasági időszakra beadott bevallás kódja" mező kitöltött. (Hibakód=&lt;M045&gt;)</Msg>
         </Message>
-        <Message id="55" msgLevel="error">
+        <Message id="56" msgLevel="error">
             <CalcId>16930</CalcId>
             <Msg>A bevallás jellege H, O vagy üres lehet. (Hibakód=&lt;M022&gt;)</Msg>
         </Message>
-        <Message id="56" msgLevel="fatalerror">
+        <Message id="57" msgLevel="fatalerror">
             <CalcId>148</CalcId>
             <Msg>A bevallás gyakorisága mezőt kötelező kitölteni. (Hibakód=&lt;M024&gt;)</Msg>
         </Message>
-        <Message id="57" msgLevel="error">
+        <Message id="58" msgLevel="error">
             <CalcId>17425</CalcId>
             <CalcId>17424</CalcId>
             <CalcId>17426</CalcId>
             <Msg>Tiltás M029 és M061 hibakódokhoz: A Jelölje, ha kis- és középvállalkozóként vall kötelezettséget mező tiltásának feltételei ha a Kötelezettség Egyéb adatai mezőcsoportban  nem jelölt a  Gyftv. 36. § (4) / 36. § (4a) bekezdése szerinti mező egyike sem ha a bevallás gyakorisága "E" vagy "G", akkor a Kötelezettség Egyéb adatai mezőcsoportban csak a Gyftv. 36. § (1) bekezdése szerinti mezők tölthetők ki.  (Hibakód=&lt;M071&gt;)</Msg>
         </Message>
-        <Message id="58" msgLevel="error">
+        <Message id="59" msgLevel="error">
             <CalcId>17358</CalcId>
             <CalcId>17378</CalcId>
             <CalcId>17379</CalcId>
@@ -4250,7 +4257,7 @@
             <CalcId>17393</CalcId>
             <Msg>Tiltás M102, M104 és M115 hibakódokhoz: A Kötelezettség menüpont 243-as adónem sorának tiltásának feltételei a Bevallás az egyes havi kötelezettségekről mezőcsoport nem tölthető ki, ha a bevallás gyakorisága nem H a Kötelezettség egyéb adatai mezőcsoportban a Gyftv. 36. § (1) bekezdése szerinti kötelezettségen belül egyik mező sem jelölt a Bevallás az egyes havi kötelezettségekről, a Bevallás az előleg-kötelezettségről, és a Bevallás az éves fizetési kötelezettségről mezőcsoportok közül egy-szerre csak egy lehet kitöltött.  (Hibakód=&lt;M135&gt;)</Msg>
         </Message>
-        <Message id="59" msgLevel="error">
+        <Message id="60" msgLevel="error">
             <CalcId>17398</CalcId>
             <CalcId>17394</CalcId>
             <CalcId>17395</CalcId>
@@ -4260,7 +4267,7 @@
             <CalcId>17417</CalcId>
             <Msg>Tiltás M104, M105, M115 hibakódokhoz: A Kötelezettség menüpont 244-es adónem sorának tiltásának feltételei a Bevallás az egyes havi kötelezettségekről mezőcsoport nem tölthető ki, ha a bevallás gyakorisága nem H a Kötelezettség egyéb adatai mezőcsoportban a Gyftv. 36. § (2) bekezdése szerinti kötelezettségen belül egyik mező sem jelölt a Bevallás az egyes havi kötelezettségekről, a Bevallás az előleg-kötelezettségről, és a Bevallás az éves fizetési kötelezettségről mezőcsoportok közül egy-szerre csak egy lehet kitöltött. (Hibakód=&lt;M136&gt;)</Msg>
         </Message>
-        <Message id="60" msgLevel="error">
+        <Message id="61" msgLevel="error">
             <CalcId>17399</CalcId>
             <CalcId>17396</CalcId>
             <CalcId>17397</CalcId>
@@ -4270,7 +4277,7 @@
             <CalcId>17418</CalcId>
             <Msg>Tiltás M104, M113 és M115 hibakódokhoz A Kötelezettség menüpont 246-os adónem sorának tiltásának feltételei a Bevallás az egyes havi kötelezettségekről mezőcsoport nem tölthető ki, ha a bevallás gyakorisága nem H a Kötelezettség egyéb adatai mezőcsoportban a Gyftv. 36. § (4) / Gyftv. 36. § (4a) bekezdése szerinti kötelezettségen belül a gyógyszerismertetőt foglalkoztató, és a "kis- és középvállalkozóként vall kötelezettséget" mezők közül egyik sem jelölt. a Bevallás az egyes havi kötelezettségekről, a Bevallás az előleg-kötelezettségről, és a Bevallás az éves fizetési kötelezettségről mezőcsoportok közül egy-szerre csak egy lehet kitöltött. (Hibakód=&lt;M137&gt;)</Msg>
         </Message>
-        <Message id="61" msgLevel="error">
+        <Message id="62" msgLevel="error">
             <CalcId>17400</CalcId>
             <CalcId>17422</CalcId>
             <CalcId>17423</CalcId>
@@ -4280,7 +4287,7 @@
             <CalcId>17419</CalcId>
             <Msg>Tiltás M104, M115 és M119 hibakódokhoz: Kötelezettség menüpont 247-es adónem sorának tiltásának feltételei a Bevallás az egyes havi kötelezettségekről mezőcsoport nem tölthető ki, ha a bevallás gyakorisága nem H a Kötelezettség egyéb adatai mezőcsoportban a Gyftv. 36. § (4) / Gyftv. 36. § (4a) bekezdése szerinti kötelezettségen belül a gyógyászati segédeszközt ismertetőt foglalkoztató, és a "kis- és középvállalkozóként vall kötelezettséget" mezők közül egyik sem jelölt. a Bevallás az egyes havi kötelezettségekről, a Bevallás az előleg-kötelezettségről, és a Bevallás az éves fizetési kötelezettségről mezőcsoportok közül egy-szerre csak egy lehet kitöltött. (Hibakód=&lt;M138&gt;)</Msg>
         </Message>
-        <Message id="62" msgLevel="error">
+        <Message id="63" msgLevel="error">
             <CalcId>17401</CalcId>
             <CalcId>17427</CalcId>
             <CalcId>17428</CalcId>
@@ -4290,7 +4297,7 @@
             <CalcId>17420</CalcId>
             <Msg>Tiltás M104, M115 és M122 hibakódokhoz  Kötelezettség menüpont 283-as adónem sorának tiltásának feltételei a Bevallás az egyes havi kötelezettségekről mezőcsoport nem tölthető ki, ha a bevallás gyakorisága nem H a Kötelezettség egyéb adatai mezőcsoportban a Gyftv. 40/A. § (1) bekezdése szerinti kötelezettségen belül egyik mező sem jelölt a Bevallás az egyes havi kötelezettségekről, a Bevallás az előleg-kötelezettségről, és a Bevallás az éves fizetési kötelezettségről mezőcsoportok közül egy-szerre csak egy lehet kitöltött. (Hibakód=&lt;M139&gt;)</Msg>
         </Message>
-        <Message id="63" msgLevel="error">
+        <Message id="64" msgLevel="error">
             <CalcId>17429</CalcId>
             <CalcId>17430</CalcId>
             <CalcId>17431</CalcId>
@@ -4311,7 +4318,7 @@
             <CalcId>17421</CalcId>
             <Msg>Tiltás M104 és M127 hibakódokhoz A Bevallás az előleg-kötelezettségről (248-as adónem) mezőcsoport tiltásának feltételei A bevallás gyakorisága nem G a Kötelezettség egyéb adatai mezőcsoportban a Gyftv. 36. § (1) bekezdése szerinti kötelezettségen belül egyik mező sem jelölt a Bevallás az egyes havi kötelezettségekről, a Bevallás az előleg-kötelezettségről, és a Bevallás az éves fizetési kötelezettségről mezőcsoportok közül egyszerre csak egy lehet kitöltött. (Hibakód=&lt;M140&gt;)</Msg>
         </Message>
-        <Message id="64" msgLevel="error">
+        <Message id="65" msgLevel="error">
             <CalcId>17438</CalcId>
             <CalcId>17439</CalcId>
             <CalcId>17440</CalcId>
@@ -4332,78 +4339,78 @@
             <CalcId>17416</CalcId>
             <Msg>Tiltás M104 és M131 hibakódokhoz A Bevallás az  éves fizetési kötelezettségről (248-as adónem) mezőcsoport tiltásának feltételei A bevallás gyakorisága nem E a Kötelezettség egyéb adatai mezőcsoportban a Gyftv. 36. § (1) bekezdése szerinti kötelezettségen belül egyik mező sem jelölt a Bevallás az egyes havi kötelezettségekről, a Bevallás az előleg-kötelezettségről, és a Bevallás az éves fizetési kötelezettségről mezőcsoportok közül egyszerre csak egy lehet kitöltött. (Hibakód=&lt;M141&gt;)</Msg>
         </Message>
-        <Message id="65" msgLevel="error">
+        <Message id="66" msgLevel="error">
             <CalcId>16932</CalcId>
             <Msg>A bevallás gyakorisága H (havi), G (éves előleg-kötelezettség) vagy E (éves) lehet. (Hibakód=&lt;M025&gt;)</Msg>
         </Message>
-        <Message id="66" msgLevel="error">
+        <Message id="67" msgLevel="error">
             <CalcId>16935</CalcId>
             <Msg>Ha a Kötelezettség egyéb adatai mezőcsoport  - Gyftv. 36. § (2),  - a Gyftv. 36. § (4) / 36. § (4a), és a - a 40/A. § (1) bekezdése alapján a 36. § (1) bekezdésben foglalt kötelezettségen túli 10%-os fizetési kötelezettség közül valamelyik mező(k) jelölt(ek), akkor a bevallás gyakorisága: "H". (Hibakód=&lt;M030&gt;)</Msg>
         </Message>
-        <Message id="67" msgLevel="error">
+        <Message id="68" msgLevel="error">
             <CalcId>16936</CalcId>
             <Msg>Ha a Kötelezettség egyéb adatai mezőcsoportban a Gyftv. 36. § (1)bekezdés szerinti kötelezettség alpontja közül valamelyik mező(k) jelölt(ek), akkor a bevallás gyakorisága: "H", "G" vagy "E" lehet. (Hibakód=&lt;M031&gt;)</Msg>
         </Message>
-        <Message id="68" msgLevel="error">
+        <Message id="69" msgLevel="error">
             <CalcId>16942</CalcId>
             <CalcId>16941</CalcId>
             <Msg>Ha a bevallás gyakorisága: "G", akkor nem lehet kitöltött a bevallás típusa. Ez a feltétel fordítva is fennáll.  (Hibakód=&lt;M054&gt;)</Msg>
         </Message>
-        <Message id="69" msgLevel="error">
+        <Message id="70" msgLevel="error">
             <CalcId>17148</CalcId>
             <CalcId>17149</CalcId>
             <Msg>Ha csak az adózóazonosító jel van kitöltve, akkor a bevallás típusa és fajtája kódkocka nem tölthető ki.  (Hibakód=&lt;1052594/x043&gt;)</Msg>
         </Message>
-        <Message id="70" msgLevel="error">
+        <Message id="71" msgLevel="error">
             <CalcId>17539</CalcId>
             <CalcId>16882</CalcId>
             <Msg>Egyéni vállalkozó adózónál a bevallás típusa mező értéke csak A (átalakulás), E (egyéni vállalkozói megszűnés), H (feltételek hiánya az adóalanyiság alatt), S (egyéni vállalkozói, ügyvédi, szabadalmi ügyvivői, közjegyzői tevékenység szüneteltetése), vagy üres lehet és a bevallás fajtája mező nem lehet kitöltött. (Hibakód=&lt;1052639/x025&gt;)</Msg>
         </Message>
-        <Message id="71" msgLevel="error">
+        <Message id="72" msgLevel="error">
             <CalcId>16883</CalcId>
             <CalcId>16884</CalcId>
             <Msg>Ha az Ön által feltüntetett adószám első számjegye 1, 2, 3 értékű, akkor a bevallás típusa mező értéke csak M, A, F, H, V, B, D, Z vagy üres lehet, a bevallás fajtája mező értéke 1, 2, 3, 4 vagy üres lehet. (Hibakód=&lt;x026&gt;)</Msg>
         </Message>
-        <Message id="72" msgLevel="error">
+        <Message id="73" msgLevel="error">
             <CalcId>282</CalcId>
             <Msg>Ha a bevallás típusa F (felszámolás), V (végelszámolás) vagy D (kényszertörlési eljárás), akkor a bevallás fajtáját is ki kell tölteni. (Hibakód=&lt;x013&gt;)</Msg>
         </Message>
-        <Message id="73" msgLevel="error">
+        <Message id="74" msgLevel="error">
             <CalcId>283</CalcId>
             <Msg>Ha a bevallás típusa nem F (felszámolás), nem V (végelszámolás), nem D (kényszertörlési eljárás) vagy üres, akkor a bevallás fajtája nem lehet kitöltött. (Hibakód=&lt;x014&gt;)</Msg>
         </Message>
-        <Message id="74" msgLevel="error">
+        <Message id="75" msgLevel="error">
             <CalcId>279</CalcId>
             <Msg>Ha a Bevallás fajtája mező kitöltött, akkor a Bevallás típusa mezőnek is kitöltöttnek kell lenni. (Hibakód=&lt;1052554/x040&gt;)</Msg>
         </Message>
-        <Message id="75" msgLevel="error">
+        <Message id="76" msgLevel="error">
             <CalcId>17151</CalcId>
             <Msg>Ha a bevallás típusa kódkockában D (kényszertörlési eljárás) jelzés szerepel, akkor a bevallás fajtája mező értéke csak 1, vagy 2 lehet. (Hibakód=&lt;1052511/x044&gt;)</Msg>
         </Message>
-        <Message id="76" msgLevel="error">
+        <Message id="77" msgLevel="error">
             <CalcId>559</CalcId>
             <Msg>Ha a Kötelezettség egyéb adatai mezőcsoportban a Gyftv. 36. § (4) / 36. § (4a) bekezdés szerinti kötelezettségnél jelölt a "kis- és középvállalkozóként vall kötelezettséget" mező, akkor a gyógyszerismertetőt vagy a gyógyászati segédeszköz ismertetőt foglakoztató mezőnek is kitöltöttnek kell lennie. (Hibakód=&lt;M061&gt;)</Msg>
         </Message>
-        <Message id="77" msgLevel="error">
+        <Message id="78" msgLevel="error">
             <CalcId>17348</CalcId>
             <CalcId>17349</CalcId>
             <Msg>Az egyéni vállalkozó az előtársasági kódkockákat ("előtársasági időszakról is elszámol" és "Kizárólag az előtársasági időszakra beadott bevallás kódja") nem töltheti ki. (Hibakód=&lt;M042&gt;)</Msg>
         </Message>
-        <Message id="78" msgLevel="error">
+        <Message id="79" msgLevel="error">
             <CalcId>16949</CalcId>
             <CalcId>16950</CalcId>
             <Msg>A Kötelezettség egyéb adatai mezőcsoportban nem lehet egyszerre kitöltött a két előtársasági időszakra vonatkozó mező. (Hibakód=&lt;M063&gt;)</Msg>
         </Message>
-        <Message id="79" msgLevel="fatalerror">
+        <Message id="80" msgLevel="fatalerror">
             <CalcId>17490</CalcId>
             <CalcId>17493</CalcId>
             <Msg>A főlap F) blokkjában az aláírás dátumát és a helység mezőt kötelező kitölteni. (Hibakód=&lt;1052443/M062&gt;)</Msg>
         </Message>
-        <Message id="80" msgLevel="error">
+        <Message id="81" msgLevel="error">
             <CalcId>17492</CalcId>
             <Msg>A főlap F) blokkjában az aláírás dátuma nem lehet korábbi a C) blokkban a bevallási időszak kezdő dátumánál. (Hibakód=&lt;1052533/M052&gt;)</Msg>
         </Message>
-        <Message id="81" msgLevel="error">
+        <Message id="82" msgLevel="error">
             <CalcId>17504</CalcId>
             <CalcId>17506</CalcId>
             <CalcId>17508</CalcId>
@@ -4412,43 +4419,43 @@
             <CalcId>17512</CalcId>
             <Msg>Meghatalmazás, képviselet mezőcsoportban az eseti meghatalmazás csatolás, az állandó meghatalmazott, a pénzügyi képviselő és a törvényes képviselő jelölése mezők közül egyszerre csak egy lehet kitöltve. (Hibakód=&lt;h002&gt;)</Msg>
         </Message>
-        <Message id="82" msgLevel="error">
+        <Message id="83" msgLevel="error">
             <CalcId>17505</CalcId>
             <CalcId>17509</CalcId>
             <Msg>Tiltás h002 és h007 hibakódokhoz: Az Állami adó- és vámhatósághoz bejelentett pénzügyi képviselő jelölése mező tiltásának feltételei Az eseti meghatalmazás csatolás, az állandó meghatalmazott és a pénzügyi képviselő mezők közül egyszerre csak egy lehet kitöltve az igazgatósági kód (az adószám utolsó 2 karaktere) nem 51-es (Hibakód=&lt;M072&gt;)</Msg>
         </Message>
-        <Message id="83" msgLevel="warning">
+        <Message id="84" msgLevel="warning">
             <CalcId>17507</CalcId>
             <Msg>Meghatalmazás, képviselet mezőcsoportban jelölték, hogy állandó meghatalmazottként nyújtották be a nyomtatványt. A beérkezett bizonylatok esetében az állandó meghatalmazás tényét, érvényességét a NAV vizsgálja a már bejelentett adatok alapján. (Hibakód=&lt;h008&gt;)</Msg>
         </Message>
-        <Message id="84" msgLevel="error">
+        <Message id="85" msgLevel="error">
             <CalcId>17494</CalcId>
             <CalcId>17495</CalcId>
             <CalcId>17499</CalcId>
             <Msg>Az adótanácsadó, adószakértő, okleveles adószakértő neve, adóazonosító száma és igazolvány száma mezőknek együttesen kell kitöltöttnek lenniük. (Hibakód=&lt;M047&gt;)</Msg>
         </Message>
-        <Message id="85" msgLevel="error">
+        <Message id="86" msgLevel="error">
             <CalcId>17496</CalcId>
             <Msg>Az adótanácsadó "Adóazonosító száma" 10 vagy 11 jegyű lehet. (Hibakód=&lt;M048&gt;)</Msg>
         </Message>
-        <Message id="86" msgLevel="error">
+        <Message id="87" msgLevel="error">
             <CalcId>17497</CalcId>
             <Msg>Ha az adótanácsadó "Adóazonosító száma" 11 számjegyű, akkor jó adószámnak kell lennie, és nem egyezhet meg az "Adózó adószámával" vagy a "Jogelőd adószámával". (Hibakód=&lt;M049&gt;)</Msg>
         </Message>
-        <Message id="87" msgLevel="error">
+        <Message id="88" msgLevel="error">
             <CalcId>17498</CalcId>
             <Msg>Ha az adótanácsadó "Adóazonosító száma" 10 számjegyű, akkor jó adóazonosítónak kell lennie, és nem egyezhet meg az "Adózó adóazonosító jelével". (Hibakód=&lt;M050&gt;)</Msg>
         </Message>
-        <Message id="88" msgLevel="error">
+        <Message id="89" msgLevel="error">
             <CalcId>17513</CalcId>
             <Msg>Meghatalmazás, képviselet mezőcsoportban csak a Kiemelt Adó- és Vámigazgatóság (51-es igazgatósági kód) illetékességéhez tartozó adózók jelölhetik, hogy pénzügyi képviselővel rendelkeznek. (Hibakód=&lt;h007&gt;)</Msg>
         </Message>
-        <Message id="89" msgLevel="error">
+        <Message id="90" msgLevel="error">
             <CalcId>17563</CalcId>
             <CalcId>17564</CalcId>
             <Msg>Ha az "Állami adó- és vámhatósághoz bejelentett, az adatszolgáltatás/bevallás aláírására jogosult állandó meghatalmazás jelölése" vagy az "Eseti meghatalmazás csatolásának jelölése" vagy az "Állami adó- és vámhatósághoz bejelentett pénzügyi képviselő jelölése" vagy az "Állami adó- és vámhatósághoz bejelentett törvényes képviselő jelölése" mezők közül valamelyik kitöltött, akkor a "Meghatalmazott, képviselő neve" és az "Adóazonosító száma" mezők kitöltése is kötelező. Fordítva is igaz, ha a "Meghatalmazott, képviselő neve" és az "Adóazonosító száma" mezők kitöltöttek, akkor az "Állami adó- és vámhatósághoz bejelentett, az adatszolgáltatás/bevallás aláírására jogosult állandó meghatalmazás jelölése" vagy az "Eseti meghatalmazás csatolásának jelölése" vagy az "Állami adó- és vámhatósághoz bejelentett pénzügyi képviselő jelölése" vagy az "Állami adó- és vámhatósághoz bejelentett törvényes képviselő jelölése" mezők közül valamelyik kötelezően kitöltendő.  (Hibakód=&lt;h011&gt;)</Msg>
         </Message>
-        <Message id="90" msgLevel="error">
+        <Message id="91" msgLevel="error">
             <CalcId>17557</CalcId>
             <CalcId>17558</CalcId>
             <CalcId>17556</CalcId>
@@ -4458,14 +4465,14 @@
             <CalcId>17562</CalcId>
             <Msg>Ha a meghatalmazott, képviselő neve mező kitöltött, akkor az adóazonosító szám mező kitöltése is kötelező, és ha az adóazonosító szám mező kitöltött akkor a meghatalmazott, képviselő neve mező kitöltése is kötelező.  A meghatalmazott, képviselő azonosító száma kitöltése esetén 10 vagy 11 karakter hosszú lehet, és nem lehet azonos az adózó adóazonosító jelével vagy adószámával. (Hibakód=&lt;h010&gt;)</Msg>
         </Message>
-        <Message id="91" msgLevel="error">
+        <Message id="92" msgLevel="error">
             <CalcId>16971</CalcId>
             <CalcId>16972</CalcId>
             <CalcId>16967</CalcId>
             <CalcId>16969</CalcId>
             <Msg>[KÖTELEZETTSÉG] Ha a Gyftv. 36. § (1) bekezdés szerinti kötelezettség sorában a havi befizetési kötelezettség alapja adata "0" (nulla, akkor a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény mező (ha kitöltött), és az engedmény érvényesítése nélküli havi befizetési kötelezettség mező is nulla. (Hibakód=&lt;M110&gt;)</Msg>
         </Message>
-        <Message id="92" msgLevel="error">
+        <Message id="93" msgLevel="error">
             <CalcId>17036</CalcId>
             <CalcId>538</CalcId>
             <CalcId>538</CalcId>
@@ -4473,19 +4480,19 @@
             <CalcId>538</CalcId>
             <Msg>Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban a 162/2009. (VIII. 3.) Korm. rendelet 3. § (1) bek. szerinti kötelezettség (adónem: 243) kötelezően kitöltendő, ha Bevallás az egyes havi kötelezettségekről mezőcsoport 243-as adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény összege nagyobb, vagy egyenlő, mint nulla. Ez a feltétel fordítva is igaz.  (Hibakód=&lt;M208&gt;)</Msg>
         </Message>
-        <Message id="93" msgLevel="error">
+        <Message id="94" msgLevel="error">
             <CalcId>16961</CalcId>
             <CalcId>16961</CalcId>
             <CalcId>16961</CalcId>
             <Msg>[Kötelezettség] A Bevallás a Gyftv. alapján havi, vagy évközi és éves bevallás benyújtására kötelezettek részére mezőcsoportban a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény értéke a 2026-os év 01., 02., és 03., hónapjára benyújtott  bevallások esetében kizárólag üres, vagy nulla lehet, KIVÉVE, ha a Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban, vagy  az adott hónapban két évre vonatkozó engedményt kíván igénybe venni mező jelölésekor a Két évet érintő engedmény esetén - Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban és a Tárgyévet megelőző év K+F adatok mezőcsoportban az "Adóév" mezőben nem 2025-ös dátum szerepel. (Hibakód=&lt;M106&gt;)</Msg>
         </Message>
-        <Message id="94" msgLevel="error">
+        <Message id="95" msgLevel="error">
             <CalcId>16953</CalcId>
             <CalcId>16953</CalcId>
             <CalcId>16953</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Bevallás az egyes havi adókötelezettségekről mezőcsoportban a Gyftv. 36. § (1) bekezdése szerinti adónemen (243) akkor szerepelhet adat, ha a Kötelezettség egyéb adatai mezőcsoportban valamelyik mezőt jelölte. (Hibakód=&lt;M102&gt;)</Msg>
         </Message>
-        <Message id="95" msgLevel="error">
+        <Message id="96" msgLevel="error">
             <CalcId>17452</CalcId>
             <CalcId>17452</CalcId>
             <CalcId>17452</CalcId>
@@ -4505,7 +4512,7 @@
             <CalcId>17443</CalcId>
             <Msg>Tiltás M254, M257, M258, M259, M260, M261 hibakódokhoz Az Önellenőrzés menüpont Kötelezettség változása (+,-) mező tiltásának feltételei ha a Kötelezettség menüpontban a Bevallás a Gyftv. alapján havi, vagy évközi és éves bevallás benyújtására kötelezettek részére mezőcsoport azonos adónem kódú sora nem kitöltött ha az Önellenőrzés menüpont, Az önellenőrzési pótlék összege ? (adónem: 215) mezőcsoportban negatív adat szerepel, akkor ebben a menüpontban jelölnie kell az ismételt önellenőrzést és az Adónemenkénti kötelezettség-változás és önellenőrzési pótlék mezőcsoport  Kötelezettség változása mezőben nem szerepelhet adat.  (Hibakód=&lt;M274&gt;)</Msg>
         </Message>
-        <Message id="96" msgLevel="error">
+        <Message id="97" msgLevel="error">
             <CalcId>17474</CalcId>
             <CalcId>17474</CalcId>
             <CalcId>17474</CalcId>
@@ -4531,7 +4538,7 @@
             <CalcId>17445</CalcId>
             <Msg>Tiltás M254, M257, M258, M259, M260, M261 hibakódokhoz Az Önellenőrzés menüpont Önellenőrzési pótlék alapja mező tiltásának feltételei ha a Kötelezettség menüpontban a Bevallás a Gyftv. alapján havi, vagy évközi és éves bevallás benyújtására kötelezettek részére mezőcsoport azonos adónem kódú sora nem kitöltött ha az Önellenőrzés menüpont, Az önellenőrzési pótlék összege ? (adónem: 215) mezőcsoportban negatív adat szerepel, akkor ebben a menüpontban jelölnie kell az ismételt önellenőrzést és az Adónemenkénti kötelezettség-változás és önellenőrzési pótlék mezőcsoport  Kötelezettség változása mezőben nem szerepelhet adat. ha az adott sor Kötelezettség változása (+,-) nem szerepel adat vagy negatív adat szerepel. (Hibakód=&lt;M275&gt;)</Msg>
         </Message>
-        <Message id="97" msgLevel="warning">
+        <Message id="98" msgLevel="warning">
             <CalcId>17004</CalcId>
             <CalcId>17005</CalcId>
             <CalcId>17006</CalcId>
@@ -4592,7 +4599,7 @@
             <CalcId>17013</CalcId>
             <Msg>Ha az összegadat 5 karakternél nagyobb, ellenőrizze, hogy nem forintban van-e kitöltve a rovat!  (Hibakód=&lt;M037&gt;)</Msg>
         </Message>
-        <Message id="98" msgLevel="warning">
+        <Message id="99" msgLevel="warning">
             <CalcId>17017</CalcId>
             <CalcId>17018</CalcId>
             <CalcId>17019</CalcId>
@@ -4653,45 +4660,45 @@
             <CalcId>17023</CalcId>
             <Msg>Ha az összegadat 4 karakternél nagyobb, ellenőrizze, hogy nem forintban van-e kitöltve a rovat! (Hibakód=&lt;M038&gt;)</Msg>
         </Message>
-        <Message id="99" msgLevel="error">
+        <Message id="100" msgLevel="error">
             <CalcId>16985</CalcId>
             <CalcId>16984</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Gyftv. 36. § (1) bekezdés szerinti kötelezettségnél a Havi befizetési kötelezettség összege = ugyanezen sor Az engedmény érvényesítése nélküli havi befizetési kötelezettség - ugyanezen sor  A Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény, de ennek az összegnek kisebbnek vagy egyenlőnek kell lennie, mint a havi befizetési kötelezettség  adata. (Hibakód=&lt;M108&gt;)</Msg>
         </Message>
-        <Message id="100" msgLevel="error">
+        <Message id="101" msgLevel="error">
             <CalcId>16954</CalcId>
             <CalcId>16954</CalcId>
             <Msg>Ha a Kötelezettség egyéb adatai mezőcsoportban a Gyftv. 36. § (1) kötelezettségen belül jelölt valamelyik mező, és a bevallás gyakorisága:"H", akkor a Bevallás az egyes havi kötelezettségekről mezőcsoport ugyanezen adóneménél (243) a havi befizetési adókötelezettség alapja, az engedmény érvényesítése nélküli befizetési kötelezettség, és a havi befizetési kötelezettség összege mezőknek kitöltöttnek kell lennie.  (Hibakód=&lt;M103&gt;)</Msg>
         </Message>
-        <Message id="101" msgLevel="error">
+        <Message id="102" msgLevel="error">
             <CalcId>16966</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Gyftv. 36. § (1) bekezdés szerinti kötelezettség sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény adata kisebb vagy egyenlő az engedmény érvényesítése nélküli havi befizetési kötelezettség mező adatánál.  (Hibakód=&lt;M109&gt;)</Msg>
         </Message>
-        <Message id="102" msgLevel="error">
+        <Message id="103" msgLevel="error">
             <CalcId>587</CalcId>
             <CalcId>16960</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Bevallás az egyes havi adókötelezettségekről mezőcsoportban a Gyftv. 36. § (2) bekezdése szerinti adónemen (244) akkor szerepelhet adat, ha a Kötelezettség egyéb adatai mezőcsoportban valamelyik mezőt jelölte. (Hibakód=&lt;M105&gt;)</Msg>
         </Message>
-        <Message id="103" msgLevel="error">
+        <Message id="104" msgLevel="error">
             <CalcId>16974</CalcId>
             <CalcId>16975</CalcId>
             <Msg>Ha a Kötelezettség egyéb adatai mezőcsoportban a Gyftv. 36. § (2) bekezdés szerinti kötelezettségen belül jelölt valamelyik mező,és a bevallás gyakorisága:"H", akkor a Bevallás az egyes havi kötelezettségekről mezőcsoport ugyanezen adóneménél (244) a havi befizetési adókötelezettség alapja, és a havi befizetési kötelezettség összege mezőknek kitöltöttnek kell lennie.  (Hibakód=&lt;M112&gt;)</Msg>
         </Message>
-        <Message id="104" msgLevel="warning">
+        <Message id="105" msgLevel="warning">
             <CalcId>16962</CalcId>
             <CalcId>16963</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Bevallás az egyes havi kötelezettségekről mezőcsoport Gyftv. 36. § (2) bekezdés szerinti kötelezettség (adónem: 244) egyenlő ezen adónem Havi befizetési kötelezettség alapja 2.5%-os szorzatával. (Hibakód=&lt;M107&gt;)</Msg>
         </Message>
-        <Message id="105" msgLevel="error">
+        <Message id="106" msgLevel="error">
             <CalcId>16976</CalcId>
             <CalcId>16977</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Bevallás az egyes havi adókötelezettségekről mezőcsoportban a Gyftv. 36. § (4) / Gyftv. 36. § (4a) bekezdés szerinti adónemen (246) akkor szerepelhet adat, ha a Kötelezettség egyéb adatai mezőcsoportban a gyógyszerismertetőt foglalkoztató mezőt jelölte, és/vagy, hogy "kis-és középvállakozóként vall kötelezettséget" vall. (Hibakód=&lt;M113&gt;)</Msg>
         </Message>
-        <Message id="106" msgLevel="error">
+        <Message id="107" msgLevel="error">
             <CalcId>16986</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Bevallás az egyes havi adókötelezettségekről mezőcsoportban a Gyftv. 36. § (4) / Gyftv. 36. § (4a) bekezdés szerinti adónem (246) sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény mező adata kisebb, vagy egyenlő mint ugynezen sorban az engedmény érvényesítése nélküli havi befizetési kötelezettség mező adata. (Hibakód=&lt;M117&gt;)</Msg>
         </Message>
-        <Message id="107" msgLevel="error">
+        <Message id="108" msgLevel="error">
             <CalcId>17037</CalcId>
             <CalcId>513</CalcId>
             <CalcId>513</CalcId>
@@ -4699,19 +4706,19 @@
             <CalcId>513</CalcId>
             <Msg>Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban a 162/2009. (VIII. 3.) Korm. rendelet 3. § (2) bek. szerinti kötelezettség (adónem: 246) kötelezően kitöltendő, ha Bevallás az egyes havi kötelezettségekről mezőcsoport 246-os adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény összege nagyobb, vagy egyenlő, mint nulla. Ez a feltétel fordítva is igaz.  (Hibakód=&lt;M209&gt;)</Msg>
         </Message>
-        <Message id="108" msgLevel="error">
+        <Message id="109" msgLevel="error">
             <CalcId>16979</CalcId>
             <Msg>Ha a Kötelezettség egyéb adatai mezőcsoportban a Gyftv. 36. § (4) / 36. § (4a) bekezdése szerinti kötelezettségen belül jelölt a gyógyszerismertetőt foglalkoztató mező, és a bevallás gyakorisága:"H", akkor a Bevallás az egyes havi kötelezettségekről mezőcsoport ugyanezen adóneménél (246) az engedmény érvényesítése nélküli befizetési kötelezettség, és a havi befizetési kötelezettség összege mezőknek kitöltöttnek kell lennie.  (Hibakód=&lt;M114&gt;)</Msg>
         </Message>
-        <Message id="109" msgLevel="error">
+        <Message id="110" msgLevel="error">
             <CalcId>16987</CalcId>
             <Msg>Ha a bevallás gyakorisága: H, és a Kötelezettség egyéb adatai mezőcsoportban a Gyftv. 36. § (4) / 36. § (4a) bekezdése szerinti kötelezettségen belül jelölt a gyógyászati segédeszközt ismertetőt foglalkoztató mező, akkor a Gyftv. 36. § (4) / Gyftv. 36. § (4a) bekezdés szerinti adónem (247) sorában a havi befizetési kötelezettség mezőnek kitöltöttnek kell lenni. (Hibakód=&lt;M118&gt;)</Msg>
         </Message>
-        <Message id="110" msgLevel="error">
+        <Message id="111" msgLevel="error">
             <CalcId>16988</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Bevallás az egyes havi adókötelezettségekről mezőcsoportban a Gyftv. 36. § (4) / Gyftv. 36. § (4a) bekezdés szerinti adónemen (247) akkor szerepelhet adat, ha a Kötelezettség egyéb adatai mezőcsoportban a gyógyászati segédeszköz ismertetőt foglalkoztató mezőt jelölte, és/vagy, hogy "kis-és középvállakozóként vall kötelezettséget" vall. (Hibakód=&lt;M119&gt;)</Msg>
         </Message>
-        <Message id="111" msgLevel="error">
+        <Message id="112" msgLevel="error">
             <CalcId>17038</CalcId>
             <CalcId>17039</CalcId>
             <CalcId>17039</CalcId>
@@ -4719,67 +4726,67 @@
             <CalcId>17039</CalcId>
             <Msg>Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban a 162/2009. (VIII. 3.) Korm. rendelet 3. § (3) bek. szerinti kötelezettség (adónem: 283) kötelezően kitöltendő, ha Bevallás az egyes havi kötelezettségekről mezőcsoport 283-as adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény összege nagyobb, vagy egyenlő, mint nulla. Ez a feltétel fordítva is igaz.  (Hibakód=&lt;M210&gt;)</Msg>
         </Message>
-        <Message id="112" msgLevel="error">
+        <Message id="113" msgLevel="error">
             <CalcId>16991</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Bevallás az egyes havi adókötelezettségekről mezőcsoportban a Gyftv. 40/A. § (1) bekezdés szerinti adónemnél (283) a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény kisebb, vagy egyenlő ue. sorban az engedmény érvényesítése nélküli havi befizetési kötelezettség adatánál. (Hibakód=&lt;M121&gt;)</Msg>
         </Message>
-        <Message id="113" msgLevel="error">
+        <Message id="114" msgLevel="error">
             <CalcId>17079</CalcId>
             <CalcId>16995</CalcId>
             <CalcId>16996</CalcId>
             <CalcId>17080</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Bevallás az egyes havi adókötelezettségekről mezőcsoportban a Gyftv. 40/A. § (1) bekezdés szerinti adónem (283) sorában a havi befizetési kötelezettség alapja nulla, akkor a sor többi adata is nulla. (Hibakód=&lt;M125&gt;)</Msg>
         </Message>
-        <Message id="114" msgLevel="error">
+        <Message id="115" msgLevel="error">
             <CalcId>16992</CalcId>
             <CalcId>16992</CalcId>
             <CalcId>16992</CalcId>
             <Msg>[KÖTELEZETTSÉG]  A Bevallás az egyes havi adókötelezettségekről mezőcsoportban a Gyftv. 40/A. § (1) bekezdés szerinti adónem (283) sorában akkor szerepelhet adat, ha a Kötelezettség egyéb adatai mezőcsoportban a Gyftv. 40/A. § (1) bekezdése szerinti kötelezettségcsoportban jelölt valamelyik mező. (Hibakód=&lt;M122&gt;)</Msg>
         </Message>
-        <Message id="115" msgLevel="error">
+        <Message id="116" msgLevel="error">
             <CalcId>16993</CalcId>
             <CalcId>16993</CalcId>
             <Msg>Ha a Kötelezettség egyéb adatai mezőcsoportban a Gyftv. 40/A. § (1) bekezdése szerinti kötelezettségen belül jelölt valamelyik mező, és a bevallás gyakorisága:"H", akkor a Bevallás az egyes havi kötelezettségekről mezőcsoport ugyanezen adóneménél (283) a havi befizetési adókötelezettség alapja, az engedmény érvényesítése nélküli befizetési kötelezettség, és a havi befizetési kötelezettség összege mezőknek kitöltöttnek kell lennie.  (Hibakód=&lt;M123&gt;)</Msg>
         </Message>
-        <Message id="116" msgLevel="error">
+        <Message id="117" msgLevel="error">
             <CalcId>17000</CalcId>
             <CalcId>17003</CalcId>
             <Msg>[KÖTELEZETTSÉG]  A Bevallás az előleg-kötelezettségről mezőcsoportban a Gyftv. 42. §. szerinti adónem (248) sorában ha az Előleg kötelezettség alapja (támogatás-növekmény) mező adata nulla, akkor az Előleg kötelezettség összege mező adata is nulla. (Hibakód=&lt;M129&gt;)</Msg>
         </Message>
-        <Message id="117" msgLevel="error">
+        <Message id="118" msgLevel="error">
             <CalcId>16998</CalcId>
             <CalcId>16998</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Bevallás az előleg-kötelezettségről mezőcsoportban akkor szerepelhet adat, ha a bevalllás gyakorisága: G (előleg), és a Kötelezettség egyéb adatai mezőcsoportban a Gyftv. 36. § (1) bekezdése szerinti kötelezettségen belül jelölt valamelyik mező. (Hibakód=&lt;M127&gt;)</Msg>
         </Message>
-        <Message id="118" msgLevel="error">
+        <Message id="119" msgLevel="error">
             <CalcId>16999</CalcId>
             <CalcId>16999</CalcId>
             <Msg>Ha a bevallás gyakorisága: G (előleg), és a Kötelezettség egyéb adatai mezőcsoportban a Gyftv. 36. § (1) bekezdése szerinti kötelezettségen belül jelölt valamelyik mező, akkor a Bevallás az előleg-kötelezettségről mezőcsoportban a Gyftv. 42. §. szerinti adónem (248) sorának minden mezőjét ki kell tölteni.. (Hibakód=&lt;M128&gt;)</Msg>
         </Message>
-        <Message id="119" msgLevel="error">
+        <Message id="120" msgLevel="error">
             <CalcId>17002</CalcId>
             <Msg>[KÖTELEZETTSÉG]  A Bevallás az előleg-kötelezettségről mezőcsoportban a Gyftv. 42. §. szerinti adónem (248) sorában az Előleg kötelezettség összege mező adatának kisebbnek kell lennie, mint az Előleg kötelezettség alapja (támogatás-növekmény) mező adata.  (Hibakód=&lt;M130&gt;)</Msg>
         </Message>
-        <Message id="120" msgLevel="error">
+        <Message id="121" msgLevel="error">
             <CalcId>17029</CalcId>
             <CalcId>17255</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Bevallás az éves fizetési kötelezettségről mezőcsoportban az Éves befizetési kötelezettség alapja mező nulla, akkor a Kötelezettség különbözet (az előleg összegének figyelembevételével) mező is nulla. (Hibakód=&lt;M133&gt;)</Msg>
         </Message>
-        <Message id="121" msgLevel="error">
+        <Message id="122" msgLevel="error">
             <CalcId>17027</CalcId>
             <CalcId>17027</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Bevallás az éves fizetési kötelezettségről mezőcsoportban akkor szerepelhet adat, ha a bevallás gyakorisága: "E", és a Kötelezettség egyéb adatai mezőcsoportban a Gyftv. 42. § (248-as adónem) szerinti kötelezettségen belül jelölt valamelyik mező. (Hibakód=&lt;M131&gt;)</Msg>
         </Message>
-        <Message id="122" msgLevel="error">
+        <Message id="123" msgLevel="error">
             <CalcId>17028</CalcId>
             <CalcId>17028</CalcId>
             <Msg>Ha a bevallás gyakorisága:"E", és a Kötelezettség egyéb adatai mezőcsoportban a Gyftv. 42. § (248-as adónem) szerinti kötelezettségen belül jelölt valamelyik mező, akkor a Bevallás az éves fizetési kötelezettségről mezőcsoportban az Éves befizetési kötelezettség alapja és a Kötelezettség különbözet (az előleg összegének figyelembevételével) mezőknek is kitöltöttnek kell lenniük. (Hibakód=&lt;M132&gt;)</Msg>
         </Message>
-        <Message id="123" msgLevel="error">
+        <Message id="124" msgLevel="error">
             <CalcId>17031</CalcId>
             <Msg>[KÖTELEZETTSÉG] A Bevallás az éves fizetési kötelezettségről mezőcsoportban a Kötelezettség különbözet (az előleg összegének figyelembevételével) mező adatának kisebbnek, vagy egyenlőnek kell lenniie, mint az Éves befizetési kötelezettség alapja mező adatának.. (Hibakód=&lt;M134&gt;)</Msg>
         </Message>
-        <Message id="124" msgLevel="error">
+        <Message id="125" msgLevel="error">
             <CalcId>17259</CalcId>
             <CalcId>17260</CalcId>
             <CalcId>17267</CalcId>
@@ -4809,7 +4816,7 @@
             <CalcId>17088</CalcId>
             <Msg>Ha a Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban szereplő adónemek sora közül több is kitöltött (vagy mindhárom sor együtt), akkor valamennyi sorban azonosnak kell lennie az engedmény megállapításához figyelembe vett K+F ráfordítás összege, az engedmény megállapításához figyelembe vett K+F ráfordítás összegéből saját ráfordítás, az engedmény megállapításához figyelembe vett K+F ráfordítás összegéből konszolidációba bevont érintett vállalkozás ráfordítása, és a Tárgyévre maximálisan igénybe vehető, arányosított engedmény mezőkben szereplő összegeknek. (Hibakód=&lt;M215&gt;)</Msg>
         </Message>
-        <Message id="125" msgLevel="error">
+        <Message id="126" msgLevel="error">
             <CalcId>552</CalcId>
             <CalcId>552</CalcId>
             <CalcId>552</CalcId>
@@ -4818,34 +4825,34 @@
             <CalcId>552</CalcId>
             <Msg>Ha Az engedmény megállapításához figyelembe vett K+F ráfordítás összege kitöltött valamelyik sorban, akkor ugyanazon sor A tárgyhavi bevallásig igénybe vett arányosított engedmény mező adata &gt;= 0. (Hibakód=&lt;M211&gt;)</Msg>
         </Message>
-        <Message id="126" msgLevel="error">
+        <Message id="127" msgLevel="error">
             <CalcId>17174</CalcId>
             <CalcId>17174</CalcId>
             <CalcId>17174</CalcId>
             <Msg>Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport "Összesen" sorának Jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata + az "Összesen" sor A tárgyhavi bevallásig igénybe vett arányosított engedmény mezők adata kisebb, vagy egyenlő, mint a Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport  Tárgyévre maximálisan igénybe vehető, arányosított engedmény mező adata. (Hibakód=&lt;M222&gt;)</Msg>
         </Message>
-        <Message id="127" msgLevel="warning">
+        <Message id="128" msgLevel="warning">
             <CalcId>17041</CalcId>
             <Msg>Jelen bevallásban igénybe venni kívánt arányosított engedmény és a tárgyhavi bevallásig igénybe vett arányosított engedmény együttes összege elérte, vagy meghaladta a tárgyévre maximálisan igénybe vehető, arányosított engedmény-keret összegét (Korábbi és tárgyévet megelőző év(ek) K+F adatok, 243-as adónem). (Hibakód=&lt;M212&gt;)</Msg>
         </Message>
-        <Message id="128" msgLevel="warning">
+        <Message id="129" msgLevel="warning">
             <CalcId>17042</CalcId>
             <Msg>Jelen bevallásban igénybe venni kívánt arányosított engedmény és a tárgyhavi bevallásig igénybe vett arányosított engedmény együttes összege elérte, vagy meghaladta a tárgyévre maximálisan igénybe vehető, arányosított engedmény-keret összegét (Korábbi és tárgyévet megelőző év(ek) K+F adatok, 246-os adónem). (Hibakód=&lt;M213&gt;)</Msg>
         </Message>
-        <Message id="129" msgLevel="warning">
+        <Message id="130" msgLevel="warning">
             <CalcId>17043</CalcId>
             <Msg>Jelen bevallásban igénybe venni kívánt arányosított engedmény és a tárgyhavi bevallásig igénybe vett arányosított engedmény együttes összege elérte, vagy meghaladta a tárgyévre maximálisan igénybe vehető, arányosított engedmény-keret összegét (Korábbi és tárgyévet megelőző év(ek) K+F adatok, 283-as adónem). (Hibakód=&lt;M214&gt;)</Msg>
         </Message>
-        <Message id="130" msgLevel="error">
+        <Message id="131" msgLevel="error">
             <CalcId>17106</CalcId>
             <Msg>A Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban az "Adóév" mező kötelezően kitöltendő. (Hibakód=&lt;M216&gt;)</Msg>
         </Message>
-        <Message id="131" msgLevel="error">
+        <Message id="132" msgLevel="error">
             <CalcId>17179</CalcId>
             <CalcId>17553</CalcId>
             <Msg>Ha a bevallás a 2026. 01., 02., és 03. hónapra benyújtott, és a  Bevallás az egyes havi kötelezettségekről mezőcsoport valamelyik adóneménél a  Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény mező kitöltött,  akkor a Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban és a Két évet érintő engedmény esetén- Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban az "Adóév" csak 2024., 2023.,  2022., 2021., 2020, 2019, 2018., 2017., 2016., 2015., 2014., 2013., 2012.  év  lehet. (Hibakód=&lt;M231&gt;)</Msg>
         </Message>
-        <Message id="132" msgLevel="error">
+        <Message id="133" msgLevel="error">
             <CalcId>17285</CalcId>
             <CalcId>17286</CalcId>
             <CalcId>17291</CalcId>
@@ -4875,14 +4882,14 @@
             <CalcId>17161</CalcId>
             <Msg>Ha a Két évet érintő engedmény esetén - Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban a 243., a 246., és a 283. adónemekhez tartozó sorok közül több is kitöltött (vagy mindhárom sor együtt), akkor valamennyi sorban azonosnak kell lennie az engedmény megállapításához figyelembe vett K+F ráfordítás összege, az engedmény megállapításához figyelembe vett K+F ráfordítás összegéből saját ráfordítás, az engedmény megállapításához figyelembe vett K+F ráfordítás összegéből konszolidációba bevont érintett vállalkozás ráfordítása, és a Tárgyévre maximálisan igénybe vehető, arányosított engedmény mezőkben szereplő összegeknek. (Hibakód=&lt;M230&gt;)</Msg>
         </Message>
-        <Message id="133" msgLevel="error">
+        <Message id="134" msgLevel="error">
             <CalcId>17317</CalcId>
             <CalcId>17317</CalcId>
             <CalcId>17317</CalcId>
             <CalcId>17317</CalcId>
             <Msg>A Két évet érintő engedmény esetén - Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport 243-as adónemének sora akkor tölthatő ki, ha a Bevallás az egyes havi kötelezettségekről mezőcsoport 243-as adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény összege  nagyobb, vagy egyenlő mint nulla.  (Hibakód=&lt;M237&gt;)</Msg>
         </Message>
-        <Message id="134" msgLevel="error">
+        <Message id="135" msgLevel="error">
             <CalcId>17176</CalcId>
             <CalcId>17176</CalcId>
             <CalcId>17176</CalcId>
@@ -4897,41 +4904,41 @@
             <CalcId>17178</CalcId>
             <Msg>Ha a Két évet érintő engedmény esetén  - Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport  valamely sora kitöltött, akkor ugyanazon sor valamennyi mezőjének kitöltöttnek kell lennie.   (Hibakód=&lt;M235&gt;)</Msg>
         </Message>
-        <Message id="135" msgLevel="error">
+        <Message id="136" msgLevel="error">
             <CalcId>17175</CalcId>
             <CalcId>17175</CalcId>
             <CalcId>17175</CalcId>
             <Msg>A Két évet érintő engedmény esetén - Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport "Összesen" sorának Jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata + az "Összesen" sor A tárgyhavi bevallásig igénybe vett arányosított engedmény mezők adata kisebb, vagy egyenlő, mint a Két évet érintő engedmény esetén - Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport  Tárgyévre maximálisan igénybe vehető, arányosított engedmény mező adata. (Hibakód=&lt;M223&gt;)</Msg>
         </Message>
-        <Message id="136" msgLevel="warning">
+        <Message id="137" msgLevel="warning">
             <CalcId>17210</CalcId>
             <CalcId>17210</CalcId>
             <CalcId>17210</CalcId>
             <Msg>Jelen bevallásban igénybe venni kívánt arányosított engedmény mező és a tárgyhavi bevallásig igénybe vett arányosított engedmény mező együttes összege elérte, vagy meghaladta a tárgyévre maximálisan igénybe vehető, arányosított engedmény-keret mező összegét. (Hibakód=&lt;M236&gt;)</Msg>
         </Message>
-        <Message id="137" msgLevel="error">
+        <Message id="138" msgLevel="error">
             <CalcId>17318</CalcId>
             <CalcId>17318</CalcId>
             <CalcId>17318</CalcId>
             <CalcId>17318</CalcId>
             <Msg>A Két évet érintő engedmény esetén - Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport 246-os adónemének sora akkor tölthatő ki, ha a Bevallás az egyes havi kötelezettségekről mezőcsoport 246-os adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény összege  nagyobb, vagy egyenlő mint nulla.  (Hibakód=&lt;M238&gt;)</Msg>
         </Message>
-        <Message id="138" msgLevel="error">
+        <Message id="139" msgLevel="error">
             <CalcId>17319</CalcId>
             <CalcId>17319</CalcId>
             <CalcId>17319</CalcId>
             <CalcId>17319</CalcId>
             <Msg>A Két évet érintő engedmény esetén - Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport 283-as adónemének sora akkor tölthatő ki, ha a Bevallás az egyes havi kötelezettségekről mezőcsoport 283-as adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény összege  nagyobb, vagy egyenlő mint nulla.  (Hibakód=&lt;M239&gt;)</Msg>
         </Message>
-        <Message id="139" msgLevel="error">
+        <Message id="140" msgLevel="error">
             <CalcId>17552</CalcId>
             <Msg>Ha jelölt, hogy "az adott hónapban Két évre vonatkozó engedményt kíván igénybe venni", akkor a Két évet érintő engedmény esetén  - Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban az "Adóév" nem lehet azonos a Korábbi és tárgyévet megelőző év K+F adatok mezőcsoportban feltüntetett évvel. (Hibakód=&lt;M228&gt;)</Msg>
         </Message>
-        <Message id="140" msgLevel="error">
+        <Message id="141" msgLevel="error">
             <CalcId>290</CalcId>
             <Msg>Ha az önellenőrzési mezőcsoportban az ismételt önellenőrzés mező kitöltött, akkor a bevallás jellege mező értéke O (önellenőrzés). (Hibakód=&lt;o010&gt;)</Msg>
         </Message>
-        <Message id="141" msgLevel="error">
+        <Message id="142" msgLevel="error">
             <CalcId>17052</CalcId>
             <CalcId>17053</CalcId>
             <CalcId>17053</CalcId>
@@ -4941,16 +4948,16 @@
             <CalcId>17053</CalcId>
             <Msg>[ÖNELLENŐRZÉS] Ha az Adónemenkénti kötelezettség-változás és önellenőrzési pótlék mezőcsoport Önellenőrzési pótlék összege (adónem:215) mezőben negatív adat szerepel, akkor az Önellenőrzés jelölése mezőcsoportban jelölnie kell az ismételt önellenőrzés tényét, és az Adónemenkénti kötelezettség-változás és önellenőrzési pótlék mezőcsoport többi sorában(243, 244, 246, 247, 248, 283-as adónemek) nem szerepelhet adat. (Hibakód=&lt;M254&gt;)</Msg>
         </Message>
-        <Message id="142" msgLevel="error">
+        <Message id="143" msgLevel="error">
             <CalcId>17056</CalcId>
             <CalcId>17354</CalcId>
             <Msg>[ÖNELLENŐRZÉS] Ha kizárólag az önellenőrzési pótlék összege ? mezőcsoport/mező van kitöltve, akkor ez az adat nem lehet nulla (pozitív, vagy negatív szám lehet), és jelölni kell az Önellenőrzés jelölése mezőcsoportban az ismételt önellenőrzés tényét. (Hibakód=&lt;M263&gt;)</Msg>
         </Message>
-        <Message id="143" msgLevel="error">
+        <Message id="144" msgLevel="error">
             <CalcId>213</CalcId>
             <Msg>[ÖNELLENŐRZÉS] Az Adónemenkénti kötelezettség-változás és önellenőrzési  mezőcsoportban a 243. adónem sora akkor tölthető ki, ha a Bevallás az egyes havi kötelezettségekről mezőcsoport ugyanezen adónemének sora kitöltött. (Hibakód=&lt;M257&gt;)</Msg>
         </Message>
-        <Message id="144" msgLevel="error">
+        <Message id="145" msgLevel="error">
             <CalcId>17444</CalcId>
             <CalcId>231</CalcId>
             <CalcId>232</CalcId>
@@ -4971,7 +4978,7 @@
             <CalcId>232</CalcId>
             <Msg>[ÖNELLENŐRZÉS]Ha az  Adónemenkénti kötelezettség-változás és önellenőrzési pótlék mezőcsoport valamely sorában a Kötelezettség változása (+,-) negatív összeg szerepel, akkor abban a sorban az Önellenőrzési pótlék alapja, és az Önellenőrzési pótlék összege mezők nem lehetnek kitöltöttek. (Hibakód=&lt;M255&gt;)</Msg>
         </Message>
-        <Message id="145" msgLevel="error">
+        <Message id="146" msgLevel="error">
             <CalcId>17048</CalcId>
             <CalcId>17049</CalcId>
             <CalcId>17050</CalcId>
@@ -4992,7 +4999,7 @@
             <CalcId>17050</CalcId>
             <Msg>[ÖNELLENŐRZÉS] Ha az Adónemenkénti kötelezettség-változás és önellenőrzési pótlék mezőcsoportban a Kötelezettség változása (+,-) mező pozitív, és a Jelölje, ha a bevallást a Gyftv. 37. § (1), illetve 42. § (6), (7) bekezdéseiben meghatározott adatszolgáltatás módosítása miatt önellenőrzi mezőcsoportban nincs jelölés, akkor az önellenőrzési pótlék alapja és az önellenőrzési pótlék összege mezők kötelezően kitöltendők, és a kötelezettség változása mező adata egyenlő az önellenőrzési pótlék alapja mező adatával. (Hibakód=&lt;M252&gt;)</Msg>
         </Message>
-        <Message id="146" msgLevel="error">
+        <Message id="147" msgLevel="error">
             <CalcId>17256</CalcId>
             <CalcId>17108</CalcId>
             <CalcId>17256</CalcId>
@@ -5007,7 +5014,7 @@
             <CalcId>17108</CalcId>
             <Msg>[ÖNELLENŐRZÉS] Ha az Adónemenkénti kötelezettség-változás és önellenőrzési pótlék mezőcsoport valamely sorának Önellenőrzési pótlék alapja mezőjében van adat, akkor az adott sor Kötelezettség változása ? mezőjében is kell adatnak lennie. (Hibakód=&lt;M272&gt;)</Msg>
         </Message>
-        <Message id="147" msgLevel="warning">
+        <Message id="148" msgLevel="warning">
             <CalcId>17356</CalcId>
             <CalcId>17357</CalcId>
             <CalcId>17356</CalcId>
@@ -5023,7 +5030,7 @@
             <CalcId>17357</CalcId>
             <Msg>[ÖNELLENŐRZÉS] Ha a Jelölje, ha a bevallást a Gyftv. 37. § (1), illetve 42. § (6), (7) bekezdéseiben meghatározott adatszolgáltatás módosítása miatt önellenőrzi mező jelölt, akkor az Adónemenkénti kötelezettség-változás és önellenőrzési pótlék mezőcsoportban nem kell kitölteni az Önellenőrzési pótlék alapja, és az Önellenőrzési pótlék összege mezőket. (Hibakód=&lt;M265&gt;)</Msg>
         </Message>
-        <Message id="148" msgLevel="error">
+        <Message id="149" msgLevel="error">
             <CalcId>17113</CalcId>
             <CalcId>17113</CalcId>
             <CalcId>17113</CalcId>
@@ -5033,85 +5040,85 @@
             <CalcId>17118</CalcId>
             <Msg>[ÖNELLENŐRZÉS] Ha az Adónemenkénti kötelezettség-változás és önellenőrzési pótlék mezőcsoport adónemeinek (243, 244, 246, 247, 248, 283) sorában az Önellenőrzési pótlék összege mezőben van adat, akkor az Önellenőrzési pótlék összege ? (adónem: 215) mező adata egyenlő a menücsoport adónemeinek Önellenőrzési pótlék mezőjében található összegek együttesével, kivéve, ha az Önellenőrzés jelölés mezőcsoportban jelölte az ismételt önellenőrzés tényét, és az Önellenőrzési pótlék összege ? (adónem: 215) mező adata negatív. (Hibakód=&lt;M264&gt;)</Msg>
         </Message>
-        <Message id="149" msgLevel="error">
+        <Message id="150" msgLevel="error">
             <CalcId>216</CalcId>
             <Msg>[ÖNELLENŐRZÉS] Az Adónemenkénti kötelezettség-változás és önellenőrzési  mezőcsoportban a 244. adónem sora akkor tölthető ki, ha a Bevallás az egyes havi kötelezettségekről mezőcsoport ugyanezen adónemének sora kitöltött. (Hibakód=&lt;M258&gt;)</Msg>
         </Message>
-        <Message id="150" msgLevel="error">
+        <Message id="151" msgLevel="error">
             <CalcId>17054</CalcId>
             <Msg>[ÖNELLENŐRZÉS] Az Adónemenkénti kötelezettség-változás és önellenőrzési  mezőcsoportban a 246. adónem sora akkor tölthető ki, ha a Bevallás az egyes havi kötelezettségekről mezőcsoport ugyanezen adónemének sora kitöltött. (Hibakód=&lt;M259&gt;)</Msg>
         </Message>
-        <Message id="151" msgLevel="error">
+        <Message id="152" msgLevel="error">
             <CalcId>222</CalcId>
             <Msg>[ÖNELLENŐRZÉS] Az Adónemenkénti kötelezettség-változás és önellenőrzési  mezőcsoportban a 247. adónem sora akkor tölthető ki, ha a Bevallás az egyes havi kötelezettségekről mezőcsoport ugyanezen adónemének sora kitöltött. (Hibakód=&lt;M260&gt;)</Msg>
         </Message>
-        <Message id="152" msgLevel="error">
+        <Message id="153" msgLevel="error">
             <CalcId>225</CalcId>
             <Msg>[ÖNELLENŐRZÉS] Az Adónemenkénti kötelezettség-változás és önellenőrzési  mezőcsoportban a 248. adónem sora akkor tölthető ki, ha a Bevallás az előleg-kötelezettségről, vagy a Bevallás az éves fizetési kötelezettségről mezőcsoport ugyanezen adóneme kitöltött. (Hibakód=&lt;M261&gt;)</Msg>
         </Message>
-        <Message id="153" msgLevel="error">
+        <Message id="154" msgLevel="error">
             <CalcId>228</CalcId>
             <Msg>[ÖNELLENŐRZÉS] Az Adónemenkénti kötelezettség-változás és önellenőrzési  mezőcsoportban a 283. adónem sora akkor tölthető ki, ha a Bevallás az egyes havi kötelezettségekről mezőcsoport ugyanezen adónemének sora kitöltött. (Hibakód=&lt;M262&gt;)</Msg>
         </Message>
-        <Message id="154" msgLevel="error">
+        <Message id="155" msgLevel="error">
             <CalcId>17257</CalcId>
             <Msg>[ÖNELLENŐRZÉS] Ha az  Adónemenkénti kötelezettség-változás és önellenőrzési pótlék mezőcsoport valamely sorának (243, 244, 246, 247, 248, 283 adónemek) a Kötelezettség változása (+,-) mező pozitív adatot tartalmaz, akkor az Önellenőrzési pótlék összege sor és mező (215-ös adónem) összege nagyobb vagy egyenlő, mint nulla, kivéve, ha jelölt a Jelölje, ha a bevallást a Gyftv. 37. § (1), illetve 42. § (6), (7) bekezdéseiben meghatározott adatszolgáltatás módosítása miatt önellenőrzi mező. (Hibakód=&lt;M256&gt;)</Msg>
         </Message>
-        <Message id="155" msgLevel="error">
+        <Message id="156" msgLevel="error">
             <CalcId>17243</CalcId>
             <CalcId>17245</CalcId>
             <CalcId>17244</CalcId>
             <Msg>A főlap C) blokkjában található "Kitöltött lapok száma" mezők oszlopában található számnak meg kell egyeznie a kitöltött belső lapok számával. (Példa: Ha a Kitöltött lapok számánál a 01-01-es alatt 1 szerepel, akkor legalább egy olyan lapnak kitöltve és csatolva kell lennie.) (Hibakód=&lt;1052368/M057&gt;)</Msg>
         </Message>
-        <Message id="156" msgLevel="error">
+        <Message id="157" msgLevel="error">
             <CalcId>16983</CalcId>
             <Msg>[KÖTELEZETTSÉG]  A Bevallás az egyes havi adókötelezettségekről mezőcsoportban a Gyftv. 36. § (4) / Gyftv. 36. § (4a) bekezdés szerinti adónem (246) havi befizetési kötelezettség összege mező adata egyenlő az engedmény érvényesítése nélküli havi befizetési kötelezettség mező és a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény mező különbségével. (Hibakód=&lt;M116&gt;)</Msg>
         </Message>
-        <Message id="157" msgLevel="error">
+        <Message id="158" msgLevel="error">
             <CalcId>17032</CalcId>
             <Msg>Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban a 162/2009. (VIII. 3.) Korm. rendelet 3. § (1) bek. szerinti kötelezettség (adónem: 243) Jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata egyenlő a Bevallás az egyes havi kötelezettségekről mezőcsoport 243-as adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény mező összegével, kivéve, ha a Két évet érintő engedmény esetén - Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport 243-as adónemének sorában a jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata kitöltött.   (Hibakód=&lt;M202&gt;)</Msg>
         </Message>
-        <Message id="158" msgLevel="error">
+        <Message id="159" msgLevel="error">
             <CalcId>17033</CalcId>
             <Msg>Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban a 162/2009. (VIII. 3.) Korm. rendelet 3. § (2) bek. szerinti kötelezettség (adónem: 246) Jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata egyenlő a Bevallás az egyes havi kötelezettségekről mezőcsoport 246-os adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény mező összegével, kivéve, ha a Két évet érintő engedmény esetén -  Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport 246-os adónemének sorában a jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata kitöltött. (Hibakód=&lt;M203&gt;)</Msg>
         </Message>
-        <Message id="159" msgLevel="error">
+        <Message id="160" msgLevel="error">
             <CalcId>17034</CalcId>
             <Msg>Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban a 162/2009. (VIII. 3.) Korm. rendelet 3. § (3) bek. szerinti kötelezettség (adónem: 283) Jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata egyenlő a Bevallás az egyes havi kötelezettségekről mezőcsoport 283-as adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény mező összegével, kivéve, ha a Két évet érintő engedmény esetén - a Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport 283-as adónemének sorában a jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata kitöltött. (Hibakód=&lt;M204&gt;)</Msg>
         </Message>
-        <Message id="160" msgLevel="error">
+        <Message id="161" msgLevel="error">
             <CalcId>314</CalcId>
             <Msg>Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport "Összesen" sorának a Jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata egyenlő ugyanezen mezőcsoport 243, 246, 283-as adónemeinek sorában szereplő Jelen bevallásban igénybe venni kívánt arányosított engedmény mezők összesen adatával. (Hibakód=&lt;M205&gt;)</Msg>
         </Message>
-        <Message id="161" msgLevel="error">
+        <Message id="162" msgLevel="error">
             <CalcId>316</CalcId>
             <Msg>Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport "Összesen" sorának a  tárgyhavi bevallásig igénybe vett arányosított engedmény mező adata egyenlő ugyanezen mezőcsoport 243, 246, 283-as adónemeinek sorában szereplő A tárgyhavi bevallásig igénybe vett arányosított engedmény mezők összesen adatával. (Hibakód=&lt;M206&gt;)</Msg>
         </Message>
-        <Message id="162" msgLevel="error">
+        <Message id="163" msgLevel="error">
             <CalcId>17154</CalcId>
             <Msg>A Két évet érintő engedmény esetén - Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport "Összesen" sorának a Jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata egyenlő az ugyanezen mezőcsoport 243, 246, 283-as adónemeinek sorában szereplő Jelen bevallásban igénybe venni kívánt arányosított engedmény mezők összesen adatával. (Hibakód=&lt;M217&gt;)</Msg>
         </Message>
-        <Message id="163" msgLevel="error">
+        <Message id="164" msgLevel="error">
             <CalcId>17155</CalcId>
             <Msg>A Két évet érintő engedmény esetén - Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport "Összesen" sorának a  mező adata egyenlő az ugyanezen mezőcsoport 243, 246, 283-as adónemeinek sorában szereplő Jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata egyenlő ugyanezen mezőcsoport 243, 246, 283-as adónemeinek sorában szereplő A tárgyhavi bevallásig igénybe vett arányosított engedmény mezők összesen adatával. (Hibakód=&lt;M218&gt;)</Msg>
         </Message>
-        <Message id="164" msgLevel="error">
+        <Message id="165" msgLevel="error">
             <CalcId>17166</CalcId>
             <Msg>Ha a Két évre vonatkozó engedmény esetén - Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban jelölt "az adott hónapban két évre vonatkozó engedményt kíván igénybe venni mező", és a Bevallás az egyes havi kötelezettségekről mezőcsoport 243-as adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény mező kitöltött, akkor a Két évre vonatkozó engedmény esetén - Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport 243-as adónemének Jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata egyenlő a  Bevallás az egyes havi kötelezettségekről mezőcsoport 243-as adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény mező adatából a Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport 243-as adónemének a Jelen bevallásban igénybe venni kívánt arányosított engedmény mezőjével. (Hibakód=&lt;M225&gt;)</Msg>
         </Message>
-        <Message id="165" msgLevel="error">
+        <Message id="166" msgLevel="error">
             <CalcId>17167</CalcId>
             <Msg>Ha a Két évet érintő engedmény esetén- Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban jelölt "az adott hónapban két évre vonatkozó engedményt kíván igénybe venni mező", és a Bevallás az egyes havi kötelezettségekről mezőcsoport 246-os adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény mező kitöltött, akkor a Két évet érintő engedmény esetén - Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport 246-os adónemének Jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata egyenlő a  Bevallás az egyes havi kötelezettségekről mezőcsoport 246-os adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény mező adatából a Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport 246-os adónemének a Jelen bevallásban igénybe venni kívánt arányosított engedmény mezőjével. (Hibakód=&lt;M226&gt;)</Msg>
         </Message>
-        <Message id="166" msgLevel="error">
+        <Message id="167" msgLevel="error">
             <CalcId>17168</CalcId>
             <Msg>Ha a Két évet érintő engedmény esetén - Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoportban jelölt "az adott hónapban két évre vonatkozó engedményt kíván igénybe venni mező", és a Bevallás az egyes havi kötelezettségekről mezőcsoport 283-as adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény mező kitöltött, akkor a Két évet érintő engedmény esetén - Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport 283-as adónemének Jelen bevallásban igénybe venni kívánt arányosított engedmény mező adata egyenlő a  Bevallás az egyes havi kötelezettségekről mezőcsoport 283-as adónemének sorában a Gyftv. 36. § (10) bekezdés alapján érvényesíthető engedmény mező adatából a Korábbi és tárgyévet megelőző év(ek) K+F adatok mezőcsoport 283-as adónemének a Jelen bevallásban igénybe venni kívánt arányosított engedmény mezőjével. (Hibakód=&lt;M227&gt;)</Msg>
         </Message>
-        <Message id="167" msgLevel="error">
+        <Message id="168" msgLevel="error">
             <CalcId>17540</CalcId>
             <Msg>Futtassa a számított mezők újraszámítását! (Hibakód=&lt;1052422/w010&gt;)</Msg>
         </Message>
-        <Message id="168" msgLevel="error">
+        <Message id="169" msgLevel="error">
             <CalcId>17081</CalcId>
             <CalcId>17081</CalcId>
             <CalcId>17081</CalcId>
@@ -5120,7 +5127,7 @@
             <CalcId>17081</CalcId>
             <Msg>A Részletezés a 162/2009. (VIII. 3.) Korm. rendelet 3. §-ában meghatározott adatszolgáltatási kötelezettséghez mezőcsoport minden sorában: az engedmény összege K+F ráfordítás figyelembe vett megállapításához mező adata egyenlő ugyanazon sor az engedmény megállapításához figyelembe vett K+F ráfordítás összegéből saját ráfordítás + az engedmény megállapításához figyelembe vett K+F ráfordítás összegéből konszolidációba bevont érintett vállalkozás ráfordítása mező adatával. Minden sorra igaz. (Hibakód=&lt;M200&gt;)</Msg>
         </Message>
-        <Message id="169" msgLevel="warning">
+        <Message id="170" msgLevel="warning">
             <CalcId>100049</CalcId>
             <CalcId>100026</CalcId>
             <CalcId>100027</CalcId>
